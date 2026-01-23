@@ -8,7 +8,7 @@ Checklist:
 
 * Commit the code when finished.
 * The code is reviewed by another person.
-* The code is tested 2-3 times by one or more people. 
+* The code is tested 2-3 times by one or more people.
 
 # Working Agreement:
 
@@ -33,7 +33,7 @@ Acceptable excuse: (delay within 48hours)
 
 # Calendar:
 
-* 2-3 hours.
+* Work time outside of the lab: 2-3 hours.
 * Have the website skeleton by the end of the first week.
 * Finish designing work within 2 weeks.
 * Finish 50% of the code by the end of the second sprint
