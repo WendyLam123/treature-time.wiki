@@ -1,3 +1,6 @@
+---
+title: Visions
+---
 Marketing Slogan: Treasure Time
 
 Press release: 
