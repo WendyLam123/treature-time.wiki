@@ -6,20 +6,21 @@ The website is done when it is fully functional (the user's budget is input, lis
 
 Checklist:
 
-* Commit the code when finished
-* The code is tested and reviewed by another person.
+* Commit the code when finished.
+* The code is reviewed by another person.
+* The code is tested 2-3 times by one or more people. 
 
 # Working Agreement:
 
 We Work Best Together When:
 
-* Finish the work on time. 
-  * Finish the work from the last lab by the start of the next lab. 
+* Finish the work on time.
+  * Finish the work from the last lab by the start of the next lab.
 * Communication: group chat. Acceptable delay: 24hours
-* Actively communicate with each other when needed. 
-* If one's work needs another's assistance, active help and collaboration are expected. 
+* Actively communicate with each other when needed.
+* If one's work needs another's assistance, active help and collaboration are expected.
 
-# Communication: 
+# Communication:
 
 Group chat. Acceptable delay: 24hours business day (If weekend: 48hours business. Need to respond by Monday:
 
@@ -30,11 +31,11 @@ Acceptable excuse: (delay within 48hours)
 * Big Exam
 * Employment (urgent only)
 
-# Calendar: 
+# Calendar:
 
-* 2-3 hours. 
+* 2-3 hours.
 * Have the website skeleton by the end of the first week.
 * Finish designing work within 2 weeks.
 * Finish 50% of the code by the end of the second sprint
 * Finish 100% of the code by one week before the end of the fifth sprint.
-* Finish review and testing by the end of the fifth sprint. 
+* Finish review and testing by the end of the fifth sprint.
