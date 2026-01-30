@@ -3,24 +3,6 @@ title: User Stories
 ---
 **_Product Backlog_**
 
-**Must -S- Open website**
-
-As a student I want to be able to open the website so I can use it.
-
-Acceptance Criteria:
-
-* The website opens when the url is clicked
-* The website opens when the url is entered in the space bar
-
-**Must - S - Be able to see the website**
-
-As a student I want to be able to see the website and view all the features when it is open so I can actually use the website.
-
-Acceptance Criteria:
-
-* The website opens to a GUI
-* The website does not show an error code
-
 **Must - M- Easy Navigation**
 
 As a student I want to be able to use the website with ease, so I can best find the most suitable options for myself
@@ -87,5 +69,23 @@ Acceptance Criteria: 
 * Information is the newest. 
 
 **_This sprint_**
+
+**Must -S- Open website**
+
+As a student I want to be able to open the website so I can use it.
+
+Acceptance Criteria:
+
+* The website opens when the url is clicked
+* The website opens when the url is entered in the space bar
+
+**Must - S - Be able to see the website**
+
+As a student I want to be able to see the website and view all the features when it is open so I can actually use the website.
+
+Acceptance Criteria:
+
+* The website opens to a GUI
+* The website does not show an error code
 
 **_Done_**
