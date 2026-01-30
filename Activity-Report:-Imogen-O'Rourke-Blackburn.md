@@ -5,3 +5,5 @@
 There are no issues to report.
 
 ##### **Activity Report**
+
+**GUI Design - to do**
