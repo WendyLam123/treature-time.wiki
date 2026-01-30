@@ -3,7 +3,7 @@ title: User Stories
 ---
 **_Product Backlog_**
 
-**Open website**
+**S- Open website**
 
 As a student I want to be able to open the website so I can use it.
 
@@ -12,7 +12,7 @@ Acceptance Criteria:
 * The website opens when the url is clicked
 * The website opens when the url is entered in the space bar
 
-**Be able to see the website**
+**S - Be able to see the website**
 
 As a student I want to be able to see the website and view all the features when it is open so I can actually use the website.
 
@@ -21,7 +21,7 @@ Acceptance Criteria:
 * The website opens to a GUI
 * The website does not show an error code
 
-**Easy Navigation**
+**M- Easy Navigation**
 
 As a student I want to be able to use the website with ease, so I can best find the most suitable options for myself
 
@@ -31,7 +31,7 @@ Acceptance Criteria:
 * The GUI is easy to navigate 
 * The GUI well explained
 
-**Be able to put in the budget** 
+**L - Be able to put in the budget** 
 
 As a student I want to be able to input my budget so that the website knows how much money I have to use
 
@@ -40,7 +40,7 @@ Acceptance Criteria:
 * I can input my budget exactly
 * I will be told if the number I inputted is invalid
 
-**Be able to have results after inputting budget**
+**L- Be able to have results after inputting budget**
 
 As a student I want to be able to view the recommended options based on my inputted budget so that I can make informed decisions
 
@@ -49,7 +49,7 @@ Acceptance Criteria:
 * I can clearly view my results after inputting my budget
 * The results are informative and straightforward
 
-**See details about result**
+**L -See details about result**
 
 As a student I want to be able to see details about each option so that I can know more about the option and see if it fits my needs. 
 
@@ -58,7 +58,7 @@ Acceptance Criteria: 
 * Details are folded in a way that the user can easily unfold them. 
 * Details include important information such as the rating of the option and what type of dorm it is. 
 
-**See pictures of the floor plan**
+**M - See pictures of the floor plan**
 
 As a student that had a hard time choosing my floor plans, an image of the floor plans would help me make choices easier.
 
@@ -67,7 +67,7 @@ Acceptance Criteria: 
 * Be able to view the dorms, before selecting your plan
 * Have a selection of dorm pictures that are listed
 
-**Be able to see all floor plans**
+**M -Be able to see all floor plans**
 
 As a student I want to be able to be able to read about the floor plans and not just see them.
 
@@ -76,7 +76,7 @@ Acceptance Criteria: 
 * Have the ability to read over all floor plans
 * Allow for viewing even for the ones outside of your budget range.
 
-**Be able to see all dining hall options**
+**M- Be able to see all dining hall options**
 
 As a student I want to be able to see all the dining hall options so that I can compare the options easily. 
 
