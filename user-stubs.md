@@ -1,3 +1,6 @@
+---
+title: User Stories
+---
 Open website
 
 As a student I want to be able to open the website so I can use it.
