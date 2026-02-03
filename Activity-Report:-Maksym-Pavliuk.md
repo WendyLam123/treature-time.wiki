@@ -2,8 +2,6 @@
 
 I will not be able to do or start anything prior to Thursday of next week (2/5) because I will be studying for my midterms and completing a stock pile of assignments.
 
-None.
-
 ##### **Activity Report**
 
 Create website url - to do
