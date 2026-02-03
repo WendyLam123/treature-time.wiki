@@ -1,4 +1,4 @@
-#### January 26 - February 01, 2026
+#### January 30 - February 02, 2026
 
 **Issues**
 
@@ -13,3 +13,5 @@ Open Website - write files - To Do
 I reviewed the previous CI and CS projects on how to create a website and grant view permissions to every visitor. I confirmed the format of how to write the basic format of files that are necessary for website building, and realized I need to create at least one HTML, CSS, and JS file. I also reviewed how to link the files together. This week, I mainly did the research and review about the process of doing how to do the work, but I haven't finished writing the files yet, so I am keeping it in Progress.
 
 2/1 @ 11:59 pm kept in Progress
+
+I can confirm that I have read the activity reports of Maksym and Imogen, and still waiting for Grayson's report.
