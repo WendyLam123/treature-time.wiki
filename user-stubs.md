@@ -68,6 +68,15 @@ Acceptance Criteria: 
 * All options are shown in a clear format. 
 * Information is the newest. 
 
+**Could - M - Collect users' opinions about housing and dinning.** 
+
+As a student, I want to see others' personal opinions about housing and dining so I can learn more about the options and potential risks and benefits. 
+
+Acceptance Criteria:
+
+* A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them. 
+* Other users can click on the options' names and see others' comments and stars for that option. 
+
 **_This sprint_**
 
 **Must -S- Open website**
@@ -90,6 +99,6 @@ Acceptance Criteria:
 
 **Must - S - Collect information**
 
-As a student I want to be able to see information about housing and dinning and so I can learn about what options I have. 
+As a student I want to be able to see information about housing and dinning and so I can learn about what options I have.
 
 **_Done_**
