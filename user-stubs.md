@@ -88,4 +88,8 @@ Acceptance Criteria:
 * The website opens to a GUI
 * The website does not show an error code
 
+**Must - S - Collect information**
+
+As a student I want to be able to see information about housing and dinning and so I can learn about what options I have. 
+
 **_Done_**
