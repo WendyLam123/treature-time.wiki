@@ -9,6 +9,8 @@ none
 
 **Activity Report**
 
+Collect info: On-campus dining options
+
 #### January 30 - February 01, 2026
 
 **Issues**
