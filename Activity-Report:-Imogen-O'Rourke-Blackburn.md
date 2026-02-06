@@ -1,3 +1,27 @@
+#### February 3 - February 8, 2026
+
+##### Issues
+
+There are no issues to report
+
+##### Activity Report
+
+Be able to see: GUI design- Layouts and Colors - To-Do
+
+40 Minutes
+
+Had the team review and discuss the color palette. Made updates to the color palette. Uploaded color palette with notes to layout wiki. Scratched previous layout design draft and designed a new one. Had team discuss layout. Layout was approved. Uploaded Layout design images to layout wiki. Moved to Done because team had input and review along the way.
+
+2/6 @ 11:42 Moved to Done
+
+30 Minutes 
+
+Be able to see: Images - collect all necessary images - To Do
+
+Started to collect all images necessary for the website. Uploading them into a wiki until finding a real home for them. They are sorted by first year, second year, dorm, housing, floor plan, regular pictures.
+
+2/6 @12:22 kept in-to-do
+
 #### January 30th - February 2, 2026
 
 ##### Issues
@@ -14,12 +38,4 @@ I gathered the colors and their codes for the website. Uploading them to a CSS f
 
 1/31 @ 7:13pm kept in To-do
 
-#### February 3 - February 8, 2026
-
-##### Issues
-
-There are no issues to report
-
-##### Activity Report
-
-Be able to see: GUI design- Layouts and Colors - To-Do
+#### 
