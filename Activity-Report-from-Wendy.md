@@ -1,7 +1,15 @@
 ---
 title: 'Activity Report: Wendy'
 ---
-#### January 30 - February 02, 2026
+#### February 02 - February 8, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+#### January 30 - February 01, 2026
 
 **Issues**
 
