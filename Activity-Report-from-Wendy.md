@@ -11,6 +11,8 @@ none
 
 Collect info: On-campus dining options
 
+I researched the on-campus dining options and put the information into a Word document. 
+
 #### January 30 - February 01, 2026
 
 **Issues**
