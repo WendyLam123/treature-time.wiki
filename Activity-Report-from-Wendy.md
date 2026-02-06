@@ -11,7 +11,11 @@ none
 
 Collect info: On-campus dining options
 
-I researched the on-campus dining options and put the information into a Word document. 
+40 min
+
+I researched the on-campus dining options and put the information into a Word document.
+
+2/6 @12:40 kept in Progress
 
 #### January 30 - February 01, 2026
 
