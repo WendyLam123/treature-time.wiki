@@ -13,7 +13,7 @@ Collect info: On-campus dining options
 
 40 min
 
-I researched the on-campus dining options and put the information into a Word document.
+I researched the drexel's on-campus dining options and put the information into a Word document. I visited websites like https://drexel.mydininghub.com/en/dining-plans to learn more about information about the dining options and what some terms mean. I also viewed people's comments on some of the dining plan in Drexel University to know about how people commonly think about the options, so our website can give a more detailed and objective perspective to the users of our website later. But since I am still collecting information, I am keeping it in Progress. 
 
 2/6 @12:40 kept in Progress
 
