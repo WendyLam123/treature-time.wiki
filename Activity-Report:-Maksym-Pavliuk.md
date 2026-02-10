@@ -1,12 +1,20 @@
-#### February 6th, 2026 - February 9th, 2026
+#### February 2nd, 2026 - February 8, 2026
 
-#### Issues:
+**Issues**
 
-I have no issues
+I have midterm studying to still do, but I wll make sure to finish most of the research before lab next week.
 
-#### Activity:
+**Activity Report**
 
-Im in progress of completing our dorm options that we will be using in the calculator, currently working on an iFrame method so we could link our pictures directly from the website.
+Collect info: Campus Floor Plans
+
+40 min
+
+Im in progress of completing our dorm options that we will be using in the calculator, currently working on an iFrame method so we could link our pictures directly from the website. I have reviewed some of the past reviews on buildings and kept track of them as well. The work is still in progress, there is much research since this is one of the main information segments. There is still work to do so it is being kept in progress.
+
+2/6 @12:40 kept in Progress
+
+I can confirm that I have read the activity reports of Wendys, Imogens, and Graysons.
 
 #### January 30th, 2026 - February 2nd, 2026
 
