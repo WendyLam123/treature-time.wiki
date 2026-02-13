@@ -16,12 +16,24 @@ I can confirm that I have carefully read the activity reports of Imogen, Wendy, 
 
 **February 3rd - February 8th**
 
-**Issues** 
+**Issues**
 
 None to report
 
 **Activity Report**
 
-I found a free hosting site called InfinityFree for us to use. I then uploaded our current files to the server I created. Then I created a new ticket called Create - Home Page, this ticket entails building the hme page based off of the UI design that Imogen made. I then started working on the page.
+I found a free hosting site called InfinityFree for us to use. I then uploaded our current files to the server I created. Then I created a new ticket called Create - Home Page, this ticket entails building the home page based off of the UI design that Imogen made. I then started working on the page.
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**February 8th - February 13th**
+
+**Issues**
+
+I spent a lot of time working on school assignments and personal projects so I didn't have as much time to work on our website, but going forward I will be more attentive
+
+**Activity Report**
+
+I updated our homepage to include more content and uploaded the files to InfinityFree. I merged my work to main so that it was visible on github. I'm awaiting other pages to be made so that I can link them to the home page, if needed I will create the tickets and make the pages
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
