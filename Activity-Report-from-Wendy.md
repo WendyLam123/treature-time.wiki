@@ -1,11 +1,21 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### February 09 - February 15, 2026
+
+**Issues**
+
+None
+
+**Activity Report**
+
+Create - Dining Page
+
 #### February 02 - February 8, 2026
 
 **Issues**
 
-I have a lot of things to do and need to spend some time studying for the midterms. So I may not be able to work during the weekend. But I will make sure to finish my task before the next lab. 
+I have a lot of things to do and need to spend some time studying for the midterms. So I may not be able to work during the weekend. But I will make sure to finish my task before the next lab.
 
 **Activity Report**
 
