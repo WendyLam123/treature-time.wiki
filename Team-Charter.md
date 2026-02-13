@@ -15,7 +15,7 @@ Checklist:
 We Work Best Together When:
 
 * Finish the work on time.
-  * Finish the work from the last lab by the start of the next lab.
+  * Finish some/most of the work from the last lab by the start of the next lab.
 * Communication: group chat. Acceptable delay: 24hours
 * Actively communicate with each other when needed.
 * If one's work needs another's assistance, active help and collaboration are expected.
@@ -42,4 +42,4 @@ Acceptable excuse: (delay within 48hours)
 
 # **Sprint** #1 **Retrospective:**
 
-* All user tasks assigned were finished and done in time for the demo. The group followed the team charter and communicated effectively, worked consistently and on time.
+* We changed an item in the working agreement. We changed "Finish the work from the last lab by the start of the next lab" to "Finish some/most of the work from the last lab by the start of the next lab", because we realized that some tasks may take longer and couldn't finish the task within one week, so it may be better is only shown you contributed enough during the week and can finish the work by next week or later. 
