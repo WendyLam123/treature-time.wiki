@@ -42,4 +42,4 @@ Acceptable excuse: (delay within 48hours)
 
 # **Sprint** #1 **Retrospective:**
 
-* We changed an item in the working agreement. We changed "Finish the work from the last lab by the start of the next lab" to "Finish some/most of the work from the last lab by the start of the next lab", because we realized that some tasks may take longer and couldn't finish the task within one week, so it may be better is only shown you contributed enough during the week and can finish the work by next week or later. 
+* We changed an item in the working agreement. We changed "Finish the work from the last lab by the start of the next lab" to "Finish some/most of the work from the last lab by the start of the next lab", because we realized that some tasks may take longer and couldn't finish the task within one week. 
