@@ -39,3 +39,7 @@ Acceptable excuse: (delay within 48hours)
 * Finish 50% of the code by the end of the second sprint
 * Finish 100% of the code by one week before the end of the fifth sprint.
 * Finish review and testing by the end of the fifth sprint.
+
+# **Sprint** #1 **Retrospective:**
+
+* 
