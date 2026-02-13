@@ -42,4 +42,4 @@ Acceptable excuse: (delay within 48hours)
 
 # **Sprint** #1 **Retrospective:**
 
-* 
+* All user tasks assigned were finished and done in time for the demo. The group followed the team charter and communicated effectively, worked consistently and on time.
