@@ -11,7 +11,7 @@ All-you-care-to-eat dining halls: 
   * Have a variety of food choices. 
   * Have a variety of healthy and diverse vegetable dishes
 * Perelman Center for Jewish Life Cafe:
-  * Provide kosher meals. 
+  * Provide kosher meals.
 
 First year plans:
 
@@ -117,24 +117,28 @@ Include all freshman meal plan options, and also: 
 <td>Price:</td>
 <td>Dining Dollars (per term):</td>
 <td>Meal swipes (per term):</td>
+<td>Cost per meal swipes(exclude dining dollars)</td>
 </tr>
 <tr>
 <td>Block 25 + 200 Dining Dollars</td>
 <td>$570</td>
 <td>$200</td>
 <td>25</td>
+<td>$14.8</td>
 </tr>
 <tr>
 <td>Block 25 + 200 Dining Dollars</td>
 <td>$1020</td>
 <td>$350</td>
 <td>50</td>
+<td>$13.4</td>
 </tr>
 <tr>
 <td>Block 25 + 200 Dining Dollars</td>
 <td>$1470</td>
 <td>$500</td>
 <td>80</td>
+<td>$12.13</td>
 </tr>
 </table>
 
