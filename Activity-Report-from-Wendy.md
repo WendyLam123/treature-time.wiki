@@ -5,11 +5,27 @@ title: 'Activity Report: Wendy'
 
 **Issues**
 
-None
+I have work on weekends, so I may not be able to work much during weekends. But I will use weekdays to do the work and can finish my work before the next meeting. 
 
 **Activity Report**
 
+Collect info: On-campus dining options
+
+60 min
+
+I finished the dining plans information collection and have put all the information on the wiki-layout-page so everyone can access the information. I collected the information about freshmen and upperclass students' dining options and how Drexel food is commonly viewed by others. I couldn't find much information about what plans people like the most, but I have made them easy to compare, and show about what are some benefits or concerns of choosing them. I have moved the task to review. 
+
+2/12 @23:30 move to Review
+
 Create - Dining Page
+
+30 min
+
+I created a new HTML file for the dining page and have started adding the information I collected on the dining page and adjusting the colors and layout. I haven't finished it yet, but I will finish it by the next lab. I will leave it in progress.
+
+2/14 @22:30 kept in Progress
+
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson.
 
 #### February 02 - February 8, 2026
 
