@@ -1,3 +1,19 @@
+#### February 9 - February 15, 2026
+
+##### Issues
+
+There are no issues to report
+
+##### Activity Report
+
+45 minutes
+
+Be able to see: Images - collect all necessary images - To Do
+
+Continued working on grabbing the images for their own file. Almost completely done with the image collection for first year housing.
+
+2/13 @11:57 kept in to-do
+
 #### February 3 - February 8, 2026
 
 ##### Issues
@@ -14,7 +30,7 @@ Had the team review and discuss the color palette. Made updates to the color pal
 
 2/6 @ 11:42 Moved to Done
 
-30 Minutes 
+30 Minutes
 
 Be able to see: Images - collect all necessary images - To Do
 
