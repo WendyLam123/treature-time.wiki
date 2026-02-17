@@ -1,3 +1,21 @@
+#### February 9th - February 15th, 2026
+
+**Issues**
+
+One of the issues I encountered was my train malfunctioning. I had no knowledge this would of happened, so I couldn't attend this lab. So I wouldn't be able to get feed back from my lab partners in real time, so I didn't touch the html code and only sticked to research.
+
+**Activity Report**
+
+**Collect Info: Floor Plans / Collect Info: On-campus housing**
+
+60 Min (At Home)
+
+I finished up the floor plans and housing information issues and have put the information I gathered onto the wiki page. I gathered information like technical information about floor plans, like layouts, ac, bathroom types and etc by including them as picture from the main page of drexel as just research and not for public use purposes. I also added housing comparison overview of how people view each of these dorms from a professional standpoint. I also addded which dorms would best choose you based on what you like and added pros and cons of living in each dorm.
+
+2/14 @21:30 moved to Review
+
+I can confirm that I have read the activity reports of Wendy, Imogen, and Grayson.
+
 #### February 2nd, 2026 - February 8, 2026
 
 **Issues**
