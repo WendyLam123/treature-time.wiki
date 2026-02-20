@@ -3,16 +3,6 @@ title: User Stories
 ---
 **_Product Backlog_**
 
-**Must - M- Easy Navigation**
-
-As a student I want to be able to use the website with ease, so I can best find the most suitable options for myself
-
-Acceptance Criteria:
-
-* The GUI is simple
-* The GUI is easy to navigate 
-* The GUI well explained
-
 **Must - L - Be able to put in the budget** 
 
 As a student I want to be able to input my budget so that the website knows how much money I have to use
@@ -39,6 +29,17 @@ Acceptance Criteria: 
 
 * Details are folded in a way that the user can easily unfold them. 
 * Details include important information such as the rating of the option and what type of dorm it is. 
+
+**Could - M - Collect users' opinions about housing and dinning.**
+
+As a student, I want to see others' personal opinions about housing and dining so I can learn more about the options and potential risks and benefits.
+
+Acceptance Criteria:
+
+* A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them.
+* Other users can click on the options' names and see others' comments and stars for that option.
+
+**_This sprint_**
 
 **Must - M - See pictures of the floor plan**
 
@@ -68,16 +69,15 @@ Acceptance Criteria: 
 * All options are shown in a clear format. 
 * Information is the newest. 
 
-**Could - M - Collect users' opinions about housing and dinning.**
+**Must - M- Easy Navigation**
 
-As a student, I want to see others' personal opinions about housing and dining so I can learn more about the options and potential risks and benefits.
+As a student I want to be able to use the website with ease, so I can best find the most suitable options for myself
 
 Acceptance Criteria:
 
-* A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them.
-* Other users can click on the options' names and see others' comments and stars for that option.
-
-**_This sprint_**
+* The GUI is simple
+* The GUI is easy to navigate 
+* The GUI well explained
 
 **_Done_**
 
