@@ -1,11 +1,23 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### February 16 - February 22, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Create - Dining Page
+
+30 min
+
 #### February 09 - February 15, 2026
 
 **Issues**
 
-I have work on weekends, so I may not be able to work much during weekends. But I will use weekdays to do the work and can finish my work before the next meeting. 
+I have work on weekends, so I may not be able to work much during weekends. But I will use weekdays to do the work and can finish my work before the next meeting.
 
 **Activity Report**
 
@@ -13,7 +25,7 @@ Collect info: On-campus dining options
 
 60 min
 
-I finished the dining plans information collection and have put all the information on the wiki-layout-page so everyone can access the information. I collected the information about freshmen and upperclass students' dining options and how Drexel food is commonly viewed by others. I couldn't find much information about what plans people like the most, but I have made them easy to compare, and show about what are some benefits or concerns of choosing them. I have moved the task to review. 
+I finished the dining plans information collection and have put all the information on the wiki-layout-page so everyone can access the information. I collected the information about freshmen and upperclass students' dining options and how Drexel food is commonly viewed by others. I couldn't find much information about what plans people like the most, but I have made them easy to compare, and show about what are some benefits or concerns of choosing them. I have moved the task to review.
 
 2/12 @23:30 move to Review
 
