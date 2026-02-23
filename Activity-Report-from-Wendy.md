@@ -11,7 +11,11 @@ none
 
 Create - Dining Page
 
-30 min
+120 min
+
+I continued putting the information on the dining page and spacing the content. I added the navigation bar and made it fixed at the top of the website so users can navigate other pages easily as they scroll through the web page. When I was spacing the content, there was a margin issue that I needed to take time figure out the issue, and it was fixed. I have put most of the basic information on the dining page, but I realized I still need to put some images in it and some information about the dining hall, as well as more comments and images about the food in the dining hall. I will leave it in progress. 
+
+2/22 @22:25 kept in Progress
 
 #### February 09 - February 15, 2026
 
