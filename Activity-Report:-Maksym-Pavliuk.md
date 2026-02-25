@@ -1,3 +1,21 @@
+#### February 16 - February 22, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Create - Housing Page
+
+120 min
+
+I started working on the skeleton of the housing page. I was able to get a basic idea of the website down, and Im planning to add images next working section. I got done descriptions of the housing, and the quick comparison overview tab at the bottom. I spent most of my time after that actually trying to integrate the server so it would pop up on pages, when prompted.
+
+2/20 @18:30 kept in Progress
+
+I can confirm that I have read the activity reports of Wendy, Imogen, and Grayson.
+
 #### February 9th - February 15th, 2026
 
 **Issues**
