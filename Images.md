@@ -4,7 +4,7 @@ First Year:
 
 \-Bentley
 
-* floor plan 
+* floor plan
   * https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/room-plans/bentley-hall-typical-room-x04-2person.jpg
 * Regular
   * outside
@@ -15,8 +15,8 @@ First Year:
 * floor plan
   * 4 person suite :https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/room-plans/caneris-typical-suite-x12-4person/caneris-typical-suite-x12-4person_16x9.jpg
   * 6 person suite :https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/room-plans/caneris-typical-suite-x17-6person.jpg
-* Regular 
-  * Outside https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/caneris-3200x1600/caneris-3200x1600_160x53.jpg 
+* Regular
+  * Outside https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/caneris-3200x1600/caneris-3200x1600_160x53.jpg
   * Bare bedroom https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/caneris-hall/drexel-caneris-hall-dorm-room-1/drexel-caneris-hall-dorm-room-1_160x53.jpg
 
 \-Kelly
@@ -30,7 +30,7 @@ First Year:
 
 \-North Hall
 
-* floor plans 
+* floor plans
   * 4 person https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/room-plans/north-hall-typical-suite-wx14-4person.jpg
   * 6 person https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/room-plans/north-hall-typical-suite-ex12-6person.jpg
 * Regular
@@ -56,4 +56,10 @@ First Year:
 
 \-Van R
 
-Second Year:
+* floor plans
+  *  https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/room-plans/van-r-typical-suite-x10-4person.jpg
+  * https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/room-plans/van-r-typical-suite-x10-4person.jpg
+* regular
+  * https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/VanR_3.jpg?w=942&h=530&as=0&hash=DBF4190A01F4AC70AE3CC5442BAD9426
+  * https://drexel.edu/studentlife/~/media/Drexel/EMSS-Site-Group/StudentLife/Images/campus-living/housing/residential-halls/VanR_2.jpg?w=942&h=530&as=0&hash=81A370CFDE91E46F9E551061E738A778
+* Second Year:
