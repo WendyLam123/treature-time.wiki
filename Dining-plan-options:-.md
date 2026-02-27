@@ -2,16 +2,9 @@ Campus food grade in Niche: C
 
 * Most people comment on the food at Drexel being overpriced, saying it's limited and doesn’t match the price. 
 
-dining location:
+Introduction: 
 
-All-you-care-to-eat dining halls: 
-
-* Urban Eatery: 
-  * Offers seven different stations. 
-  * Have a variety of food choices. 
-  * Have a variety of healthy and diverse vegetable dishes
-* Perelman Center for Jewish Life Cafe:
-  * Provide kosher meals.
+Drexel's meal plans provide a flexible and convenient way to manage student meals. But the more option student have, the more questions students may have regarding which meal plan to choose. To help students make a wise decision, here are all the meal plan options Drexel provides to freshmen and upperclassman and graduate students. Drexel freshmen have 3 options. Drexel upperclassmen and graduate students have 7 more options other than the 3 options they can choose.
 
 First year plans:
 
@@ -64,17 +57,20 @@ $10.26
 </tr>
 </table>
 
-* Unused Dining dollars roll over to the next term. 
-* Unused meal swipes don’t roll over to the next term. 
-* Meal exchange: You can use 1 meal per meal period to exchange meals at the Perelman Center for Jewish Life Cafe.
-* All plans allow meal exchange at The Perelman Center for Jewish Life.
-* All plans have 2 meals for guests.
+Important information for the Drexel Meal plans:
+
+* Unused Dining dollars will transfer to the next term if students have purchased the next term dining plan before the deadline. 
+* Unused meal swipes will not transfer to the next term, so be cautious of unused meal swipes.
+* Meal exchange: Students can use 1 meal per meal period to exchange meals at the Perelman Center for Jewish Life Cafe.
+* All plans above allow meal exchange at The Perelman Center for Jewish Life.
+* All plans above have 2 meals for guests each term. Students can invite their friends or family outside or inside the school to enjoy the meal with them.
 
 Which to choose?
 
 * Not a breakfast person? Choose Weekly 14! You can have dinner and lunch every day.
 * Breakfast person? Choose All Access, and you can access as many meals as you like. 
-* Want a flexible and convenient way to manage your meals? Choose a meal plan!
+
+A meal plan provides a flexible and convenient way to manage student meals. But the more option student have, the more questions students may have regarding which meal plan to choose. To help students make a wise decision, here are all the meal plan options Drexel provides to freshmen and upperclassman and graduate students. Drexel freshmen have 3 options. Drexel upperclassmen and graduate students have 4 more options other than the 3 options they can choose.
 
 Upperclassman and Graduate Students:
 
@@ -144,3 +140,95 @@ Include all freshman meal plan options, and also: 
 
 * All can exchange meals at the Perelman Center for Jewish Life using meal swipes (One meal swipe per exchange).
 * Choose any of these if you want to have food in the dining hall occasionally.
+
+More Information About Drexel's Dining Plan: 
+
+Where to eat?
+
+* With meal plans that include meal swipes, students can enjoy unlimited access meal in the Urban Eatery. 
+* You can also use a meal swipe to exchange a meal in the Perelman Center for Jewish Life Cafe, where provide kosher meals. 
+
+All-you-care-to-eat dining halls: 
+
+* Urban Eatery: 
+  * Location: 3400 Lancaster Ave, Philadelphia, PA 19104
+  * Phone: (215) 571-3286
+  * Menu: https://drexel.mydininghub.com/en/location/urban-eatery
+  * Hours:
+    * Monday 7 AM–10 PM 
+    * Tuesday 7 AM–10 PM 
+    * Wednesday 7 AM–10 PM
+    * Thursday 7 AM–10 PM
+    * Friday 7 AM–9 PM
+    * Saturday 9 AM–9 PM
+    * Sunday 9 AM–10 PM
+  * Offers seven different stations. 
+  * Have a variety of healthy and diverse vegetable dishes
+  * Calories of different foods are all listed in the menu. If you are on a diet or want to check the calories to selectively intake every day's calories, this is an easy choice for you!
+
+(other hours: make a list, and the user chooses which weekday/weekend to check the hour. For example: click Monday: ---\> Monday options. 
+
+### **Monday - Thursday**
+
+<dl>
+<dt>Breakfast</dt>
+<dd>7:00AM-11:00AM</dd>
+<dt>Lunch</dt>
+<dd>11:00AM-4:00PM</dd>
+<dt>Dinner</dt>
+<dd>4:00PM-10:00PM</dd>
+<dt>All Day</dt>
+<dd>7:00AM-10:00PM</dd>
+</dl>
+
+---
+
+### **Friday**
+
+<dl>
+<dt>Breakfast</dt>
+<dd>7:00AM-11:00AM</dd>
+<dt>Lunch</dt>
+<dd>11:00AM-4:00PM</dd>
+<dt>Dinner</dt>
+<dd>4:00PM-9:00PM</dd>
+<dt>All Day</dt>
+<dd>7:00AM-9:00PM</dd>
+</dl>
+
+---
+
+### **Saturday**
+
+<dl>
+<dt>Brunch</dt>
+<dd>9:00AM-2:00PM</dd>
+<dt>Lunch</dt>
+<dd>2:00PM-4:00PM</dd>
+<dt>Dinner</dt>
+<dd>4:00PM-9:00PM</dd>
+<dt>All Day</dt>
+<dd>9:00AM-9:00PM</dd>
+</dl>
+
+### **Sunday**
+
+<dl>
+<dt>Brunch</dt>
+<dd>9:00AM-2:00PM</dd>
+<dt>Lunch</dt>
+<dd>2:00PM-4:00PM</dd>
+<dt>Dinner</dt>
+<dd>4:00PM-10:00PM</dd>
+<dt>All Day</dt>
+<dd>9:00AM-10:00PM</dd>
+</dl>
+
+---
+
+Other options:
+
+* Perelman Center for Jewish Life Cafe:
+  * Provide a variety of kosher meals for students with religious needs. 
+* Northside Dining Terrace:
+  * Provide a variety of retail dining options, such as Chick-fil-A and Wild Blue Sushi. Students can use Drexel Dollars to purchase food there. 
