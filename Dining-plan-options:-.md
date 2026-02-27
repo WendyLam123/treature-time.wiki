@@ -65,6 +65,11 @@ Important information for the Drexel Meal plans:
 * All plans above allow meal exchange at The Perelman Center for Jewish Life.
 * All plans above have 2 meals for guests each term. Students can invite their friends or family outside or inside the school to enjoy the meal with them.
 
+Cautious:
+
+* Drexel's campus food grade is C in Niche. 
+* Urban Eatery rates low on Google reviews. Most people think the meal plans are overpriced, and it's getting "high school cafeteria level food" with fine dining prices. Some people comment that the common areas in the Urban Eatery are a good place for students, especially freshmen, to have a place to meet new people or socialize. 
+
 Which to choose?
 
 * Not a breakfast person? Choose Weekly 14! You can have dinner and lunch every day.
@@ -152,7 +157,7 @@ All-you-care-to-eat dining halls: 
 
 * Urban Eatery: 
   * Google reviews: 2.4 / 5 stars. (show stars)
-  * People have mixed comments about the food; some think some items are good, while others comment on the bad taste and texture of some food. Most people think the service are terirble. 
+  * People have mixed comments about the food; some think some items are good, while others comment on the bad taste and texture of some food. Most people think the service are terirble.
     * Location: 3400 Lancaster Ave, Philadelphia, PA 19104
     * Phone: (215) 571-3286
     * Menu: https://drexel.mydininghub.com/en/location/urban-eatery
@@ -231,12 +236,12 @@ All-you-care-to-eat dining halls: 
 Other options:
 
 * Perelman Center for Jewish Life Cafe:
-  * Google Review: 4/5 
+  * Google Review: 4/5
     * [**Address**](https://www.google.com/search?sca_esv=994c67758b62ae08&sxsrf=ANbL-n5GlArIxFgYyzQ-76hU_ffteB48xA:1772212094866&q=the+caf%C3%A9+at+the+perelman+center+for+jewish+life+philadelphia+address&ludocid=10583170729236430562&sa=X&ved=2ahUKEwij_oXDlPqSAxWfElkFHYPZIJAQ6BN6BAgfEAI)**:** 118 N 34th St, Philadelphia, PA 19104
 
       **Phone:** [(215) 895-2531](https://www.google.com/search?q=Perelman+Center+for+Jewish+Life+Cafe&oq=Perelman+Center+for+Jewish+Life+Cafe&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigAdIBBzkyMWowajmoAgCwAgHxBU6fsUHZfgoM&sourceid=chrome&ie=UTF-8#)
-    * Cafe hours are Monday-Thursday 11am -7pm. 
-    * Grab and go items. 
+    * Cafe hours are Monday-Thursday 11am -7pm.
+    * Grab and go items.
     * Accept meal swipes, dining dollars, dragon dollars, and cash and credit cards.
     * Provide a variety of kosher meals for students with religious needs.
 * Northside Dining Terrace:
@@ -284,4 +289,4 @@ Other options:
 
     Suggest new hours
     * Provide a variety of retail dining options, such as Chick-fil-A and Wild Blue Sushi. Students can use Drexel Dollars to purchase food there.
-    * Most people think the food, services, and atmosphere are good. Some people comment on the bad service and the unfreshed food. 
+    * Most people think the food, services, and atmosphere are good. Some people comment on the bad service and the unfreshed food.
