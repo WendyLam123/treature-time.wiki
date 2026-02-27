@@ -1,6 +1,16 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### February 23 - March 1, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Create - Dining Page
+
 #### February 16 - February 22, 2026
 
 **Issues**
