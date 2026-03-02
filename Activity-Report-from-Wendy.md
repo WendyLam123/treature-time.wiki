@@ -5,7 +5,7 @@ title: 'Activity Report: Wendy'
 
 **Issues**
 
-I have a math exam on Monday, so I need to spend my weekends studying for it. So I may not be able to work much during weekends, but I will work on weekdays and finish the work before the next lab. 
+I have a math exam on Monday, so I need to spend my weekends studying for it. So I may not be able to do much work during weekends, but I will do more on weekdays and try to finish the work before the next lab.
 
 **Activity Report**
 
@@ -13,7 +13,7 @@ Create - Dining Page
 
 70 min
 
-I realized I need to put more information about the dining hall on the webpage, and I am working on researching and putting information in it. I am also working on the iframe to put some images in the webpage, but I am not really familiar with it, so I need to spend more time learning about it. I am also adjusting the content on the webpage to make sure the information is clear, and all necessary info and suggestions are listed. There are more things that I need to research and put in the website, so it's still in progress. 
+I realized I need to put more information about the dining hall on the webpage, and I am working on researching and putting information in it. I am also working on the iframe to put some images in the webpage, but I am not really familiar with it, so I need to spend more time learning about it. I am also adjusting the content on the webpage to make sure the information is clear, and all necessary info and suggestions are listed. There are more things that I need to research and put in the website, so it's still in progress.
 
 3/1 @ 20:00 kept in Progress
 
