@@ -1,1 +1,1 @@
-![Team E4 Burndown Sprint #2 \(2\).png](uploads/a34f7320f321fad81cc4ab0054f41a5a/Team_E4_Burndown_Sprint__2__2_.png){width=600 height=371}
+![Team E4 Burndown Sprint #2 \(3\).png](uploads/fa2ae2c1616f5d5606cdbc35cf8e8a40/Team_E4_Burndown_Sprint__2__3_.png){width=600 height=371}
