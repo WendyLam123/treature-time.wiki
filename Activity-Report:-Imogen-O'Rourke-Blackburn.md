@@ -12,7 +12,9 @@ Be able to see: Images - collect all necessary images - To Do
 
 Continued working on grabbing the images for their own file. First year housing is complete. Also updated some code on the index.html to change the wording on the Home Screen.
 
-2/27 @12:45 kept in to-do
+2/27 @12:45 kept in to-do 
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
 
 #### February 9 - February 15, 2026
 
