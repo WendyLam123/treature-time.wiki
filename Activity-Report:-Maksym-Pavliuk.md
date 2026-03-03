@@ -1,3 +1,23 @@
+#### February 23 - March 1, 2026
+
+**Issues**
+
+I have been sick most of the week myself, and I have been trying to work on the housing page and creating links to it. But my sickness was getting the better of me.
+
+**Activity Report**
+
+Create - Housing Page
+
+120 min
+
+I continued working on the Housing page, I still have yet to push the new changes. Because my HTML code keeps breaking all over the place for some odd reason. It is largely due to the iFrame related images I have been working with. This concept is new to me and was introduced to me by Professor Pirmann to avoid copy right issues. But I have changed the outline of the website a little more to fit the images of the iFrame. I plan to fix it completely by next week and push the completed Housing page.
+
+3/1 @20:30 kept in Progress
+
+I can confirm that I have read the activity reports of Wendy, Imogen, and Grayson.
+
+#### 
+
 #### February 16 - February 22, 2026
 
 **Issues**
@@ -10,11 +30,13 @@ Create - Housing Page
 
 120 min
 
-I started working on the skeleton of the housing page. I was able to get a basic idea of the website down, and Im planning to add images next working section. I got done descriptions of the housing, and the quick comparison overview tab at the bottom. I spent most of my time after that actually trying to integrate the server so it would pop up on pages, when prompted.
+I started working on the Housing page, creating the first outline of the HTML code.
 
 2/20 @18:30 kept in Progress
 
 I can confirm that I have read the activity reports of Wendy, Imogen, and Grayson.
+
+#### 
 
 #### February 9th - February 15th, 2026
 
