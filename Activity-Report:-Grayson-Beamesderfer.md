@@ -37,3 +37,15 @@ I spent a lot of time working on school assignments and personal projects so I d
 I updated our homepage to include more content and uploaded the files to InfinityFree. I merged my work to main so that it was visible on github. I'm awaiting other pages to be made so that I can link them to the home page, if needed I will create the tickets and make the pages
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**February 23rd - March 1st, 2026**
+
+**Issues**
+
+Unfortunately I was sick during our lab period so I was unable to attend in person, however I worked on the calculator page logic
+
+**Activity Report**
+
+I started working on the calculator page logic locally on my own computer, I haven't pushed the changes I've made to main yet because it's not in a working state yet but I will by our next meeting.
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
