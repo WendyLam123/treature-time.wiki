@@ -17,6 +17,8 @@ I realized I need to put more information about the dining hall on the webpage, 
 
 3/1 @ 20:00 kept in Progress
 
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson.
+
 #### February 16 - February 22, 2026
 
 **Issues**
