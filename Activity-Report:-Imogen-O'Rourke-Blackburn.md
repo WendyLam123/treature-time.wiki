@@ -1,3 +1,19 @@
+#### February 23- March 1st, 2026
+
+##### Issues
+
+I made a commit to the index.html and it went through on gitlab but not the site. Unclear about what went wrong
+
+##### Activity Report
+
+50 minutes
+
+Be able to see: Images - collect all necessary images - To Do
+
+Continued working on grabbing the images for their own file. First year housing is complete. Also updated some code on the index.html to change the wording on the Home Screen.
+
+2/27 @12:45 kept in to-do
+
 #### February 9 - February 15, 2026
 
 ##### Issues
