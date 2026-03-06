@@ -45,3 +45,9 @@ Acceptable excuse: (delay within 48hours)
 * We changed an item in the working agreement. We changed "Finish the work from the last lab by the start of the next lab" to "Finish some/most of the work from the last lab by the start of the next lab", because we realized that some tasks may take longer and couldn't finish the task within one week.
 
 Update signed by, Wendy, Maksym, Greyson, and Imogen
+
+# **Sprint** #2 **Retrospective:**
+
+* After discussing as a team we decided that the team charter does not need to be updated after this sprint and it is still satisfactory
+
+Update signed by, Wendy, Maksym, Greyson, and Imogen
