@@ -67,13 +67,15 @@ Important information for the Drexel Meal plans:
 
 Cautious:
 
-* Drexel's campus food grade is C in Niche. 
-* Urban Eatery rates low on Google reviews. Most people think the meal plans are overpriced, and it's getting "high school cafeteria level food" with fine dining prices. Some people comment that the common areas in the Urban Eatery are a good place for students, especially freshmen, to have a place to meet new people or socialize. 
+* Drexel's campus food grade is C in Niche.
+* Urban Eatery rates low on Google reviews. Most people think the meal plans are overpriced, and it's getting "high school cafeteria level food" with fine dining prices. Some people comment that the common areas in the Urban Eatery are a good place for students, especially freshmen, to have a place to meet new people or socialize.
 
 Which to choose?
 
-* Not a breakfast person? Choose Weekly 14! You can have dinner and lunch every day.
-* Breakfast person? Choose All Access, and you can access as many meals as you like. 
+* Not a breakfast person? Want a cheaper option? 
+  * Choose Weekly 14! You can have dinner and lunch every day.
+* Breakfast person? Athletes? Want more food choices? 
+  * Choose All Access, and you can access as many meals as you like. 
 
 A meal plan provides a flexible and convenient way to manage student meals. But the more option student have, the more questions students may have regarding which meal plan to choose. To help students make a wise decision, here are all the meal plan options Drexel provides to freshmen and upperclassman and graduate students. Drexel freshmen have 3 options. Drexel upperclassmen and graduate students have 4 more options other than the 3 options they can choose.
 
@@ -148,6 +150,10 @@ Include all freshman meal plan options, and also: 
 
 More Information About Drexel's Dining Plan:
 
+Drexel's dining plans mainly include two components: meal swipes and dining dollars. By purchasing plans with meal swipes, such as Weekly 14 + 250 Dining Dollars, students can use one meal swipe to exchange a meal in the All-you-care-to-eat dining hall. Students can also choose to use one meal swipe to exchange a meal in the Perelman Center for Jewish Life Cafe. But it's important to know that Drexel only has one All-you-care-to-eat dining hall right now, which is the Urban Eatery.
+
+The dining dollars are money stored in the Drexel dining card. You can swipe the card to purchase food at various campus dining locations that accept dining dollars. For example, Northside Dining Terrace is a popular dining location where people purchase food using dining dollars.
+
 Where to eat?
 
 * With meal plans that include meal swipes, students can enjoy unlimited access meal in the Urban Eatery.
@@ -155,25 +161,29 @@ Where to eat?
 
 All-you-care-to-eat dining halls: 
 
+Popular Dining Locations:
+
 * Urban Eatery: 
-  * Google reviews: 2.4 / 5 stars. (show stars)
-  * People have mixed comments about the food; some think some items are good, while others comment on the bad taste and texture of some food. Most people think the service are terirble.
-    * Location: 3400 Lancaster Ave, Philadelphia, PA 19104
-    * Phone: (215) 571-3286
-    * Menu: https://drexel.mydininghub.com/en/location/urban-eatery
-    * Hours:
-      * Monday 7 AM–10 PM
-      * Tuesday 7 AM–10 PM
-      * Wednesday 7 AM–10 PM
-      * Thursday 7 AM–10 PM
-      * Friday 7 AM–9 PM
-      * Saturday 9 AM–9 PM
-      * Sunday 9 AM–10 PM
-    * Offers seven different stations. 
-    * Have a variety of healthy and diverse vegetable dishes
-    * Calories of different foods are all listed in the menu. If you are on a diet or want to check the calories to selectively intake every day's calories, this is an easy choice for you!
+  * Urban Eatery provides rich food options. It offers 7 different stations and has a variety of healthy and diverse vegetable dishes.
+  * Calories of different foods are all listed in the menu. If you are on a diet or want to check the calories to selectively intake every day's calories, this is an easy choice for you!
+  * If you are a person who likes meeting new people, eating in an urban eatery can also be a good choice! Because there are a lot of students there, especially freshmen.
+  * But based on feedback in Google reviews, people have mixed opinions about the food provided. While some dishes are enjoyable, some dishes may have a questionable flavor and texture. The service also has an area of improvement.
+    * Google reviews: 2.4 / 5 stars. (show stars)
+      * Location: 3400 Lancaster Ave, Philadelphia, PA 19104
+      * Phone: (215) 571-3286
+      * Menu: https://drexel.mydininghub.com/en/location/urban-eatery
+      * Hours:
+        * Monday 7 AM–10 PM
+        * Tuesday 7 AM–10 PM
+        * Wednesday 7 AM–10 PM
+        * Thursday 7 AM–10 PM
+        * Friday 7 AM–9 PM
+        * Saturday 9 AM–9 PM
+        * Sunday 9 AM–10 PM
 
 (other hours: make a list, and the user chooses which weekday/weekend to check the hour. For example: click Monday: ---\> Monday options.
+
+Click any day to see the full meal hour.
 
 ### **Monday - Thursday**
 
@@ -233,7 +243,7 @@ All-you-care-to-eat dining halls: 
 
 ---
 
-Other options:
+Other Popular On-Campus Dining Options:
 
 * Perelman Center for Jewish Life Cafe:
   * Google Review: 4/5
