@@ -1,7 +1,7 @@
 ---
 title: 'Activity Report: Wendy'
 ---
-#### March 2 - 8, 2026
+#### March 2 - March 8, 2026
 
 **Issues**
 
@@ -13,7 +13,7 @@ Create - Dining Page
 
 90min
 
-I continued work on HTML and basic CSS refinement and adjustment to put the content in the HTML and make sure the CSS is not weird-looking. I adjusted the nav link and made sure it linked to actual web pages. I figured out how to adjust the iframe images and adjusted the iframe size and position. I also adjusted the paragraph alignment and checked why they aligned to the center, and made it align left, which looks better. I also adjusted the intro about the dining halls and made sure it sounds objective and gives actual, useful suggestions to the user. 
+I continued work on HTML and basic CSS refinement and adjustment to put the content in the HTML and make sure the CSS is not weird-looking. I adjusted the nav link and made sure it linked to actual web pages. I figured out how to adjust the iframe images and adjusted the iframe size and position. I also adjusted the paragraph alignment and checked why they aligned to the center, and made it align left, which looks better. I also adjusted the intro about the dining halls and made sure it sounds objective and gives actual, useful suggestions to the user.
 
 3/9 @ 13:00 kept in Progress
 
