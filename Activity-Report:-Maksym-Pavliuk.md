@@ -1,3 +1,21 @@
+#### March 2nd - March 8th, 2026
+
+**Issues**
+
+N/A
+
+**Activity Report**
+
+Create - Housing Page
+
+90 min
+
+In this lab session I was able to complete my housing page, that now displays images of the floor plans for each housing option. I added fun reviews areas and personality matching in the housing page. I started working on the sub section for this page of each page for the dormatories and am currently working in getting the campus affiliated housing for older students added to the housing as well.
+
+3/7 @ 18:30 kept in Progress
+
+#### 
+
 #### February 23 - March 1, 2026
 
 **Issues**
