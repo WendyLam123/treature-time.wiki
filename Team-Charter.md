@@ -58,8 +58,8 @@ Update signed by, Wendy, Maksym, Greyson, and Imogen
 
 # Planning CI103:
 
-* We have decided to continue to work on our current project and treat what we have now as an MVP. We agree that the project has more things to be refined, and has built a good foundation so far. 
-* Considering the time constraint, we decided to keep our current user stories and not add new user stories until we have finished the current user stories and have more time to further refine our website by adding extra features. 
+* We have decided to continue to work on our current project and treat what we have now as an MVP. We agree that the project has more things to be refined, and has built a good foundation so far.
+* Considering the time constraint, we decided to keep and prioritize our current user stories and not add new user stories until we have finished the current user stories and have more time to further refine our website by adding extra features. We agreed that our existing code is a good foundation so far, and we will expand based on it and make some adjustments based on the need. 
 
 # MVP Section
 
