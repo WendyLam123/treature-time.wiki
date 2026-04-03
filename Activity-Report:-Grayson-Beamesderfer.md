@@ -49,3 +49,15 @@ Unfortunately I was sick during our lab period so I was unable to attend in pers
 I started working on the calculator page logic locally on my own computer, I haven't pushed the changes I've made to main yet because it's not in a working state yet but I will by our next meeting.
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**March 29th - April 4th, 2026**
+
+**Issues**
+
+No issues this week, classes have been really easy so far so I don't have a heavy work load
+
+**Activity Report**
+
+I helped update our charter, user stories, and KanBan board and took screenshots to put in the lab write up document
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
