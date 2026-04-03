@@ -1,16 +1,7 @@
 ---
 title: User Stories
 ---
-**_Product Backlog_**
-
-**Must - L - Be able to put in the budget** 
-
-As a student I want to be able to input my budget so that the website knows how much money I have to use
-
-Acceptance Criteria:
-
-* I can input my budget exactly
-* I will be told if the number I inputted is invalid
+**_This Sprint_**
 
 **Must - L- Be able to have results after inputting budget**
 
@@ -39,7 +30,26 @@ Acceptance Criteria:
 * A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them.
 * Other users can click on the options' names and see others' comments and stars for that option.
 
-**_This sprint_**
+**Must - M- Easy Navigation**
+
+As a student I want to be able to use the website with ease, so I can best find the most suitable options for myself
+
+Acceptance Criteria:
+
+* The GUI is simple
+* The GUI is easy to navigate 
+* The GUI well explained
+
+**_Done_**
+
+**Must - L - Be able to put in the budget** 
+
+As a student I want to be able to input my budget so that the website knows how much money I have to use
+
+Acceptance Criteria:
+
+* I can input my budget exactly
+* I will be told if the number I inputted is invalid
 
 **Must - M - See pictures of the floor plan**
 
@@ -68,18 +78,6 @@ Acceptance Criteria: 
 * All dining hall options are shown in the website. 
 * All options are shown in a clear format. 
 * Information is the newest. 
-
-**Must - M- Easy Navigation**
-
-As a student I want to be able to use the website with ease, so I can best find the most suitable options for myself
-
-Acceptance Criteria:
-
-* The GUI is simple
-* The GUI is easy to navigate 
-* The GUI well explained
-
-**_Done_**
 
 **Must -S- Open website**
 
