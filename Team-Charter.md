@@ -31,6 +31,10 @@ Acceptable excuse: (delay within 48hours)
 * Big Exam
 * Employment (urgent only)
 
+# Week 1 CI103 Addendum
+
+After reviewing the Team Charter we have decided that the team charter is working for us and will not be changing it.
+
 # Calendar:
 
 * Work time outside of the lab: 2-3 hours.
@@ -56,6 +60,4 @@ Update signed by, Wendy, Maksym, Greyson, and Imogen
 
 * We have decided that our project is an MVP as we are not creating multiple finished projects and starting over and over again but instead working on one project continuously and updating it as necessary and going along with the project.
 
-# Week 1 CI103 Addendum 
-
-After reviewing the Team Charter we have decided that the team charter is working for us and will not be changing it.
+# 
