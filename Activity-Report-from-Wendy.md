@@ -1,6 +1,16 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### March 30 - April 5, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Dining - Refine dining location information
+
 #### March 2 - March 8, 2026
 
 **Issues**
