@@ -56,6 +56,11 @@ Update signed by, Wendy, Maksym, Greyson, and Imogen
 
 Update signed by, Wendy, Maksym, Greyson, and Imogen
 
+# Planning CI103:
+
+* We have decided to continue to work on our current project and treat what we have now as an MVP. We agree that the project has more things to be refined, and has built a good foundation so far. 
+* Considering the time constraint, we decided to keep our current user stories and not add new user stories until we have finished the current user stories and have more time to further refine our website by adding extra features. 
+
 # MVP Section
 
 * We have decided that our project is an MVP as we are not creating multiple finished projects and starting over and over again but instead working on one project continuously and updating it as necessary and going along with the project.
