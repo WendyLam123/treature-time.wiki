@@ -1,3 +1,23 @@
+#### 
+
+#### March 30th- April 5th, 2026
+
+##### Issues
+
+No issues to report coming back from break
+
+##### Activity Report
+
+1hr 30m
+
+No code work done the=is week. worked on regrouping with the team post break and readdressing the team charter, user stories, and Kanban board and getting ready for the upcoming sprint.
+
+4/3 @13:40
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
+
+#### 
+
 #### February 23- March 1st, 2026
 
 ##### Issues
@@ -12,7 +32,7 @@ Be able to see: Images - collect all necessary images - To Do
 
 Continued working on grabbing the images for their own file. First year housing is complete. Also updated some code on the index.html to change the wording on the Home Screen.
 
-2/27 @12:45 kept in to-do 
+2/27 @12:45 kept in to-do
 
 I can confirm that I have read the reports of Wendy, Maksym, and Greyson
 
