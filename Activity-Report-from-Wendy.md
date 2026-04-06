@@ -11,6 +11,14 @@ none
 
 Dining - Refine dining location information
 
+60 min
+
+I refined the website content by simplifying it, removing unnecessary sections, and emphasizing key information. I also adjusted the titles of each section to make them more engaging and better emphasize the key information in the content. I also used Font Awesome to add some icons, such as stars, to the website to make the content have more visual presentation instead of simply text. 
+
+4/5 @ 22:41 kept in Progress
+
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson.
+
 #### March 2 - March 8, 2026
 
 **Issues**
@@ -26,6 +34,8 @@ Create - Dining Page
 I continued work on HTML and basic CSS refinement and adjustment to put the content in the HTML and make sure the CSS is not weird-looking. I adjusted the nav link and made sure it linked to actual web pages. I figured out how to adjust the iframe images and adjusted the iframe size and position. I also adjusted the paragraph alignment and checked why they aligned to the center, and made it align left, which looks better. I also adjusted the intro about the dining halls and made sure it sounds objective and gives actual, useful suggestions to the user.
 
 3/9 @ 13:00 kept in Progress
+
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson.
 
 #### February 23 - March 1, 2026
 
