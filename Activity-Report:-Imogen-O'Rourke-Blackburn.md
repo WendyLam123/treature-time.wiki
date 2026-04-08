@@ -10,7 +10,7 @@ No issues to report coming back from break
 
 1hr 30m
 
-No code work done the=is week. worked on regrouping with the team post break and readdressing the team charter, user stories, and Kanban board and getting ready for the upcoming sprint.
+No code work done this week. worked on regrouping with the team post break and readdressing the team charter, user stories, and Kanban board and getting ready for the upcoming sprint.
 
 4/3 @13:40
 
