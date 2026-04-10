@@ -100,3 +100,11 @@ Acceptance Criteria:
 **Must - S - Collect information**
 
 As a student I want to be able to see information about housing and dinning and so I can learn about what options I have.
+
+**Must- S- User Guide**
+
+As a customer for this product I want a user guide so I can learn about the product before I use it.
+
+**Must- S- System Guide**
+
+As the support tech for a system/computer I want a system guide so I know what the hardware requirements are and how to install it so I can support my clients.
