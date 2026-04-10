@@ -1,6 +1,22 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### April 6 - April 12, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Dining - Refine dining location information
+
+90 min
+
+I refined the content on the dining page to make it more concise and emphasize the important information. I also organized the structure of HTML to make it easier to read (e.g., fix indentation and class name)
+
+4/10 @ 14: 37 kept in Progress
+
 #### March 30 - April 5, 2026
 
 **Issues**
@@ -13,7 +29,7 @@ Dining - Refine dining location information
 
 60 min
 
-I refined the website content by simplifying it, removing unnecessary sections, and emphasizing key information. I also adjusted the titles of each section to make them more engaging and better emphasize the key information in the content. I also used Font Awesome to add some icons, such as stars, to the website to make the content have more visual presentation instead of simply text. 
+I refined the website content by simplifying it, removing unnecessary sections, and emphasizing key information. I also adjusted the titles of each section to make them more engaging and better emphasize the key information in the content. I also used Font Awesome to add some icons, such as stars, to the website to make the content have more visual presentation instead of simply text.
 
 4/5 @ 22:41 kept in Progress
 
