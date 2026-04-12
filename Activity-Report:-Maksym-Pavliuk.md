@@ -1,3 +1,21 @@
+#### April 6 - April 12, 2026
+
+**Issues**
+
+N/A
+
+**Activity Report**
+
+Home Page - Complete Rework
+
+90 min
+
+I had noticed due to previous feedback that the homepage/index.html looked a bit outdated compared to our new parts of the website. So I worked on its spacing, organizations, headers, colors, and etc. I create a quick link section that I have to make some finishing touch ups to have the links hyperlink to the other parts of the website. Currently only the middle of the page links that float up when you hover over, take you to the calculator page, housing page, and dinning page. I plan to also add images, as I wanted to hold off on adding my own, but rather asking the team what they would like to see in the images to make sure it is up to standard.
+
+4/11 @  21:54 Kept in Progress
+
+#### 
+
 #### March 30th- April 5th, 2026
 
 ##### Issues
