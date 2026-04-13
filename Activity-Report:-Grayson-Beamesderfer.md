@@ -61,3 +61,15 @@ No issues this week, classes have been really easy so far so I don't have a heav
 I helped update our charter, user stories, and KanBan board and took screenshots to put in the lab write up document
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**April 5th - April 11th, 2026**
+
+**Issues**
+
+This week I had a lot of homework and tests to study for and codefest to do so I didn't have a lot of time to work on our project. I still was able to get the calculator working however
+
+**Activity Report**
+
+I added the calculateExpenses() function to web.js, using lists of the housing/dining options and their data and using conditionals to recommend things for the user.
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
