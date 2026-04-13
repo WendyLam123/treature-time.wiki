@@ -23,6 +23,8 @@ I added information, such as different dining locations on the dining page, and 
 
 4/12 @ 22:00 kept in Progress
 
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson.
+
 #### March 30 - April 5, 2026
 
 **Issues**
