@@ -10,13 +10,13 @@ Update - Home Page / Create - Individual Housing Pages
 
 90 min
 
-I had noticed due to previous feedback that the homepage/index.html looked a bit outdated compared to our new parts of the website. So I worked on its spacing, organizations, headers, colors, and etc. I create a quick link section that I have to make some finishing touch ups to have the links hyperlink to the other parts of the website. Currently only the middle of the page links that float up when you hover over, take you to the calculator page, housing page, and dinning page. I plan to also add images, as I wanted to hold off on adding my own, but rather asking the team what they would like to see in the images to make sure it is up to standard. 
+I had noticed due to previous feedback that the homepage/index.html looked a bit outdated compared to our new parts of the website. So I worked on its spacing, organizations, headers, colors, and etc. I create a quick link section that I have to make some finishing touch ups to have the links hyperlink to the other parts of the website. Currently only the middle of the page links that float up when you hover over, take you to the calculator page, housing page, and dinning page. I plan to also add images, as I wanted to hold off on adding my own, but rather asking the team what they would like to see in the images to make sure it is up to standard.
 
 I have also continued working on Creating individual housing pages for the dorms, with me having the base skeleton of the page down. With me now having to work with the fonts, coloring and spacing. I have the information down for the first prototype which I will use as a blueprint for the oher individual pages.
 
 4/11 @ 21:54 Both Kept in Progress
 
-#### 
+I can confirm that I have read the reports of Wendy, Imogen, and Grayson.
 
 #### March 30th- April 5th, 2026
 
