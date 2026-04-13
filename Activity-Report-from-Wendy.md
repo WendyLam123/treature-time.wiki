@@ -17,6 +17,12 @@ I refined the content on the dining page to make it more concise and emphasize t
 
 4/10 @ 14: 37 kept in Progress
 
+60 min
+
+I added information, such as different dining locations on the dining page, and made a basic CSS layout for them to be able to scroll from right to left (need future refinement). I also used Font Awesome to add icons, such as stars, to make the content more visually attractive instead of just plain text.
+
+4/12 @ 22:00 kept in Progress
+
 #### March 30 - April 5, 2026
 
 **Issues**
