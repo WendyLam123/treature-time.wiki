@@ -1,4 +1,28 @@
-#### 
+#### March 30th- April 5th, 2026
+
+##### Issues
+
+No issues to report coming back from break
+
+##### Activity Report
+
+1hr 10m
+
+**Update CSS for New Pages**
+
+Started working on blending CSS across all the pages. Mainly matching hex codes and adding the fonts from Max's page to the rest of the pages. Planning on working on formatting after so its all cohesive.
+
+4/10 @13:30
+
+10m
+
+**Update CSS for New Pages**
+
+Still updating the CSS across all pages. No problems. Same as above.
+
+4/11 @21:07 pm
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
 
 #### March 30th- April 5th, 2026
 
