@@ -30,6 +30,8 @@ Acceptance Criteria:
 * A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them.
 * Other users can click on the options' names and see others' comments and stars for that option.
 
+**_Done_**
+
 **Must - M- Easy Navigation**
 
 As a student I want to be able to use the website with ease, so I can best find the most suitable options for myself
@@ -39,8 +41,6 @@ Acceptance Criteria:
 * The GUI is simple
 * The GUI is easy to navigate 
 * The GUI well explained
-
-**_Done_**
 
 **Must - L - Be able to put in the budget** 
 
