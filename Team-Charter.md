@@ -63,7 +63,16 @@ Update signed by, Wendy, Maksym, Greyson, and Imogen
 
 Update signed by, Wendy, Maksym, Greyson, and Imogen
 
-# MVP Section
+# **Sprint** #3 **Retrospective:**
+
+* After discussing as a team we decided that the team charter does not need to be updated after this sprint and it is still satisfactory.
+
+  Update signed by, Wendy, Maksym, Greyson, and Imogen
+
+  # 
+
+  ## MVP Section
+
 
 * We have decided that our project is an MVP as we are not creating multiple finished projects and starting over and over again but instead working on one project continuously and updating it as necessary and going along with the project.
 
