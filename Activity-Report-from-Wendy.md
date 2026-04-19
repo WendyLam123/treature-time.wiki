@@ -5,7 +5,7 @@ title: 'Activity Report: Wendy'
 
 **Issues**
 
-none
+I have a midterm next Monday, so I may not be able to work on it during the weekend because I need to study for it. But I will continue the work after the exam. 
 
 **Activity Report**
 
@@ -13,7 +13,7 @@ Dining - Refine dining location information
 
 30 min
 
-I updated the dining page HTML style by adding the appropriate classes and format in the dining page HTML. For example, I use the div with the class deep-dive-container to include all of the detailed information about dining pages. The work of uniforming the style is almost done, but there is still more to do. So I am keeping it in progress. 
+I updated the dining page HTML style by adding the appropriate classes and format in the dining page HTML. For example, I use the div with the class deep-dive-container to include all of the detailed information about dining pages. The work of uniforming the style is almost done, but there is still more to do. So I am keeping it in progress.
 
 4/17 @ 14: 40 kept in Progress
 
