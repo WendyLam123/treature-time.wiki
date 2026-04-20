@@ -1,3 +1,21 @@
+#### April 13 - April 19, 2026
+
+**Issues**
+
+N/A
+
+**Activity Report**
+
+Update - Home Page
+
+60 min
+
+I was mainly working on updating the Home Page, I reconfigured the structuring of the layout. I changed up the colors to match that of drexel, added stylized pills and added structure that is pleasing to the eye. I added images as they were work in progress previously, and pushed a new image for the calculator on the page. Also added images to those pills as I previously stated and made the pills interactable so they could instantly transport you to the housing, calculator, and dinning side of the website.
+
+4/19 @ 9:41 pm Moved to Review
+
+#### 
+
 #### April 6 - April 12, 2026
 
 **Issues**
