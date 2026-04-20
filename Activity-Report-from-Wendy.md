@@ -13,7 +13,7 @@ Dining - Refine dining location information
 
 60 min
 
-I updated the dining page HTML style by adding the appropriate classes and format in the dining page HTML. For example, I use the div with the class deep-dive-container to include all of the detailed information about dining pages. The work of uniforming the style is almost done, but there is still more to do. So I am keeping it in progress.
+I updated the dining page HTML style by adding the appropriate classes and format in the dining page HTML. For example, I use the div with the class deep-dive-container to include all of the detailed information about dining pages. I also removed some old, unused CSS content to keep the CSS file organized and clean. And I also moved the CSS content from the housing page to the CSS file page, so other files can also use the CSS style and classes by linking the stylesheet to the HTML file. The work of uniforming the style is almost done, but there is still more to do. So I am keeping it in progress. 
 
 4/17 @ 14: 40 kept in Progress
 
