@@ -10,7 +10,9 @@ Update - Home Page
 
 60 min
 
-I was mainly working on updating the Home Page, I reconfigured the structuring of the layout. I changed up the colors to match that of drexel, added stylized pills and added structure that is pleasing to the eye. I added images as they were work in progress previously, and pushed a new image for the calculator on the page. Also added images to those pills as I previously stated and made the pills interactable so they could instantly transport you to the housing, calculator, and dinning side of the website.
+I was mainly working on finalizing updating the Home Page, I reconfigured the structuring of the layout. I changed up the colors to match that of drexel, added stylized pills and added structure that is pleasing to the eye. I added images as they were work in progress previously, and pushed a new image for the calculator on the page. Also added images to those pills as I previously stated and made the pills interactable so they could instantly transport you to the housing, calculator, and dinning side of the website.
+
+I also made a change to the logo on the housing page, but that was just a random detail that caught Imogens eye that she asked me to fix.
 
 4/19 @ 9:41 pm Moved to Review
 
