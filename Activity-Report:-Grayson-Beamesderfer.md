@@ -73,3 +73,13 @@ This week I had a lot of homework and tests to study for and codefest to do so I
 I added the calculateExpenses() function to web.js, using lists of the housing/dining options and their data and using conditionals to recommend things for the user.
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**April 12th - April 18th 2026**
+
+This week I had a few quizzes that I needed to study for so I didn't have a lot of time to work on the project. I still fixed a few things to do with the visuals
+
+**Activity Report**
+
+I edited web.js to use the colors that we have set as our main colors, so that the results are more visuaully appealing. To do this I only had to edit web.js
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
