@@ -16,7 +16,7 @@ I also made a change to the logo on the housing page, but that was just a random
 
 4/19 @ 9:41 pm Moved to Review
 
-#### 
+I can confirm that I have read Wendys and Graysons activity reports, but Im still waiting for Imogen.
 
 #### April 6 - April 12, 2026
 
