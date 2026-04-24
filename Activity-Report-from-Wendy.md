@@ -1,7 +1,7 @@
 ---
 title: 'Activity Report: Wendy'
 ---
-#### April 13 - April 19, 2026
+#### April 20 - April 26, 2026
 
 **Issues**
 
@@ -13,7 +13,7 @@ Dining - Refine dining location information
 
 60 min
 
-Added dining location information and updated related CSS. 
+Added dining location information and updated related CSS.
 
 4/24 @13:04 moved to Review
 
