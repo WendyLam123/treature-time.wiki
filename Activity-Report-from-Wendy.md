@@ -17,6 +17,8 @@ Added dining location information and updated related CSS.
 
 4/24 @13:04 moved to Review
 
+Collect users' opinions - Users' Opinions page
+
 #### April 13 - April 19, 2026
 
 **Issues**
