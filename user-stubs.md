@@ -12,15 +12,6 @@ Acceptance Criteria:
 * I can clearly view my results after inputting my budget
 * The results are informative and straightforward
 
-**Must - L -See details about result**
-
-As a student I want to be able to see details about each option so that I can know more about the option and see if it fits my needs. 
-
-Acceptance Criteria: 
-
-* Details are folded in a way that the user can easily unfold them. 
-* Details include important information such as the rating of the option and what type of dorm it is. 
-
 **Could - M - Collect users' opinions about housing and dinning.**
 
 As a student, I want to see others' personal opinions about housing and dining so I can learn more about the options and potential risks and benefits.
@@ -31,6 +22,15 @@ Acceptance Criteria:
 * Other users can click on the options' names and see others' comments and stars for that option.
 
 **_Done_**
+
+**Must - L -See details about result**
+
+As a student I want to be able to see details about each option so that I can know more about the option and see if it fits my needs. 
+
+Acceptance Criteria: 
+
+* Details are folded in a way that the user can easily unfold them. 
+* Details include important information such as the rating of the option and what type of dorm it is. 
 
 **Must - M- Easy Navigation**
 
