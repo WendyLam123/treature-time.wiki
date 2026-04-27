@@ -19,7 +19,7 @@ As a student, I want to see others' personal opinions about housing and dining s
 Acceptance Criteria:
 
 * A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them.
-* Other users can click on the options' names and see others' comments and stars for that option.
+* Comments can be submitted to a separate file, and the administrator can view the data from the file. 
 
 **_Done_**
 
