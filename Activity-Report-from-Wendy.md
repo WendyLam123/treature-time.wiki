@@ -13,11 +13,19 @@ Dining - Refine dining location information
 
 60 min
 
-Added dining location information and updated related CSS.
+Added dining location information and updated related CSS. Added information, such as Pro tips to help users make decisions. Listed dining plans in the Master List so users can quickly scan these and have a brief idea about how many options they have and what the dining plans are. Adjusted the dining locations tags to make them match with other tags on the other pages. 
 
 4/24 @13:04 moved to Review
 
 Collect users' opinions - Users' Opinions page
+
+60 min
+
+Created a brief page with input boxes and short questions about their opinions on a specific area. Allow users to choose which area they would like to comment on, such as dining plans, housing plans, or feedback about our website...
+
+I haven't finished it yet; there is still more work to do. I will leave it in progress.
+
+4/26 @21:15 kept in Progress
 
 #### April 13 - April 19, 2026
 
