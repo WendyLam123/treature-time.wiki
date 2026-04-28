@@ -83,3 +83,13 @@ This week I had a few quizzes that I needed to study for so I didn't have a lot 
 I edited web.js to use the colors that we have set as our main colors, so that the results are more visuaully appealing. To do this I only had to edit web.js
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**April 19th - April 26th 2026**
+
+It was midterms week so I had to spend a lot of my time studying. I wasn't able to write a lot of code for this week but I finished my task that I was assigned which was to update the home page and make it look neater
+
+**Activity Report**
+
+My task this week was to make the index page look a little bit neater and cleaner. To do this, I just cut out a lot of empty dead space that was there. I had to edit the css file to reduce the bottom margin between the navbar and the buttons
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
