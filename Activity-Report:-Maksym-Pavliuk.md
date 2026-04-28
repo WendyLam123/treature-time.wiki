@@ -12,7 +12,9 @@ Create - Individual Housing Pages
 
 I created the first page for singular housing pages, with the first one I created being Millenium Hall. It includes floor plans, an indepth explanation on the layouts, and down to earth comments.
 
-4/26  @9:55pm kept in Progress
+4/26 @9:55pm kept in Progress
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Graysons.
 
 #### April 13 - April 19, 2026
 
