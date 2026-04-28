@@ -13,7 +13,7 @@ Dining - Refine dining location information
 
 60 min
 
-Added dining location information and updated related CSS. Added information, such as Pro tips to help users make decisions. Listed dining plans in the Master List so users can quickly scan these and have a brief idea about how many options they have and what the dining plans are. Adjusted the dining locations tags to make them match with other tags on the other pages. 
+Added dining location information and updated related CSS. Added information, such as Pro tips to help users make decisions. Listed dining plans in the Master List so users can quickly scan these and have a brief idea about how many options they have and what the dining plans are. Adjusted the dining locations tags to make them match with other tags on the other pages.
 
 4/24 @13:04 moved to Review
 
@@ -26,6 +26,8 @@ Created a brief page with input boxes and short questions about their opinions o
 I haven't finished it yet; there is still more work to do. I will leave it in progress.
 
 4/26 @21:15 kept in Progress
+
+I can confirm that I have read Maksym's activity reports, but I am still waiting for Imogen's and Grayson's.
 
 #### April 13 - April 19, 2026
 
