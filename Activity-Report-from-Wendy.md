@@ -1,6 +1,22 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### April 27 - May 3, 2026
+
+**Issues**
+
+I have midterms next Monday, so I may not be able to work on it during the weekend because I need to study for them. But I will continue the work after the exams.
+
+**Activity Report**
+
+Collect users' opinions - Users' Opinions page
+
+120 min
+
+Added an opinion page HTML. Added questions to ask for user feedback for the Drexel housing and dining plan. Adjusted the related CSS to organize the structure and make it look nicer. But this task is only about the HTML and CSS aspect; the user input cannot be submitted and viewed by the admin, which is the content of the other kanban task. But I still want to adjust the content and question of this HTML page, so I will leave it in progress. 
+
+5/1 @00:37 kept in Progress
+
 #### April 20 - April 26, 2026
 
 **Issues**
