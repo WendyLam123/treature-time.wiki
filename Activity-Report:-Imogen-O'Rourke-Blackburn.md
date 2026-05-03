@@ -1,3 +1,23 @@
+#### April 27th- May 3rd, 2026
+
+##### Issues
+
+Had to go to doctors about my hip a few times this week. Had to miss class on Friday.
+
+##### Activity Report
+
+45m
+
+**Update Front-end Info**
+
+Updated information on index and housing pages. Made a few changes to statements on index page. Changed housing information for most of the residence halls.
+
+5/2 @22:19
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
+
+#### 
+
 #### April 6h- April 12th, 2026
 
 ##### Issues
