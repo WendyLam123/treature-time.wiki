@@ -93,3 +93,13 @@ It was midterms week so I had to spend a lot of my time studying. I wasn't able 
 My task this week was to make the index page look a little bit neater and cleaner. To do this, I just cut out a lot of empty dead space that was there. I had to edit the css file to reduce the bottom margin between the navbar and the buttons
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**April 27th - May 3rd 2026**
+
+This week I wasn't really that busy so I had a lot of time to work on our project and finish my task.
+
+**Activity Report**
+
+This week I worked on creating the results.html page. Before, when the user calculated their results, they were displayed right on the calculator page. For cleanliness, we wanted to change it so that the user was redirected to their own results page. So I wrote the results.html ad changed the logic so that the user gets rerouted.
+
+This week I wasn't really that busy so I had a lot of time to work on our project and finish my task.
