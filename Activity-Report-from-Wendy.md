@@ -13,9 +13,11 @@ Collect users' opinions - Users' Opinions page
 
 120 min
 
-Added an opinion page HTML. Added questions to ask for user feedback for the Drexel housing and dining plan. Adjusted the related CSS to organize the structure and make it look nicer. But this task is only about the HTML and CSS aspect; the user input cannot be submitted and viewed by the admin, which is the content of the other kanban task. But I still want to adjust the content and question of this HTML page, so I will leave it in progress. 
+Added an opinion page HTML. Added questions to ask for user feedback for the Drexel housing and dining plan. Adjusted the related CSS to organize the structure and make it look nicer. But this task is only about the HTML and CSS aspect; the user input cannot be submitted and viewed by the admin, which is the content of the other kanban task. But I still want to adjust the content and question of this HTML page, so I will leave it in progress.
 
 5/1 @00:37 kept in Progress
+
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson.
 
 #### April 20 - April 26, 2026
 
