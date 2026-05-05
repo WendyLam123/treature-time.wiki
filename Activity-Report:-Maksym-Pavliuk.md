@@ -12,7 +12,9 @@ Create - Individual Housing Pages
 
 I worked on creating the Bentley and Kelly hall pages, where I used the Millenium hall page I made for reference and a blueprint. From which I built on for Bentley and Kelly, adding both of their respective floor plans and discussed the pros and cons. I made sure to have the all the information correct, but I will get input from my teammates for some of these pages on accuracy of information as I dont live on campus and cannot confirm the stuff I have heard or seen fully.
 
-5/3 @10:35pm  kept in Progress
+5/3 @10:35pm kept in Progress
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Graysons.
 
 #### April 20 - April 26, 2026
 
