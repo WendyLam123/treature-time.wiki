@@ -3,23 +3,24 @@ title: User Stories
 ---
 **_This Sprint_**
 
-**Must - L- Be able to have results after inputting budget**
+**Must - L - Separate Pages for Housing**
 
-As a student I want to be able to view the recommended options based on my inputted budget so that I can make informed decisions
+As a student I want to be able to see housing information for just one housing option at a time on a seperate page.
+
+Acceptance criteria:
+
+* All housing options have separate clickable pages
+* All options can open on a new page
+* Information is correct and shows up 
+
+**Must - L - Second Year Housing** 
+
+As a student I want to be able to see second year housing options on the housing page.
 
 Acceptance Criteria:
 
-* I can clearly view my results after inputting my budget
-* The results are informative and straightforward
-
-**Could - M - Collect users' opinions about housing and dinning.**
-
-As a student, I want to see others' personal opinions about housing and dining so I can learn more about the options and potential risks and benefits.
-
-Acceptance Criteria:
-
-* A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them.
-* Comments can be submitted to a separate file, and the administrator can view the data from the file. 
+* All second year housing options are listed on the housing page
+* Housing page has all necessary info on the second year housing options
 
 **_Done_**
 
@@ -108,3 +109,21 @@ As a customer for this website I want a user guide so I can learn about what thi
 **Must- S- System Guide**
 
 As the support tech for a system/computer, I want a system guide, so I know what the hardware requirements are, what programming languages and systems the website uses, and how to access the code and system so I can support my clients
+
+**Must - L- Be able to have results after inputting budget**
+
+As a student I want to be able to view the recommended options based on my inputted budget so that I can make informed decisions
+
+Acceptance Criteria:
+
+* I can clearly view my results after inputting my budget
+* The results are informative and straightforward
+
+**Could - M - Collect users' opinions about housing and dinning.**
+
+As a student, I want to see others' personal opinions about housing and dining so I can learn more about the options and potential risks and benefits.
+
+Acceptance Criteria:
+
+* A separate page is allow user to give certain dorm and housing plan stars, and students can give comments about why they made the stars to them.
+* Comments can be submitted to a separate file, and the administrator can view the data from the file.
