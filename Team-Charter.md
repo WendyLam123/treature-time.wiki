@@ -68,10 +68,22 @@ Update signed by, Wendy, Maksym, Greyson, and Imogen
 * After discussing as a team we decided that the team charter does not need to be updated after this sprint and it is still satisfactory.
 
   Update signed by, Wendy, Maksym, Greyson, and Imogen
-* We have decided that our activity reports may not have the most recent information about what we updated, meaning it may take hours to days after we commit any code. So we decided to update our activity reports every time we commit something to ensure the activity reports include the most recent and up-to-date information about our progress. 
-* Goal: We will update our activity reports every time we commit something.
+* We have decided that our activity reports may not have the most recent information about what we updated, meaning it may take hours to days after we commit any code. So we decided to update our activity reports every time we commit something to ensure the activity reports include the most recent and up-to-date information about our progress.
 
-  ## MVP Section
+Goal: We will update our activity reports every time we commit something.
+
+# **Sprint** #4 **Retrospective:**
+
+* Our experience this sprint went well. We finished the user stories and had a clear understanding of what others were walking on and what else we needed to work on. We also communicated efficiently using group chat and lab meetings. 
+* After discussing as a team we decided that the team charter does not need to be updated after this sprint and it is still satisfactory. 
+
+  Update signed by, Wendy, Maksym, Greyson, and Imogen
+* Our goal last sprint went pretty well, and we think this goal helped a lot in allowing us to have a better understanding of our progress. So we decided our goal this sprint will still be this goal. 
+
+Goal: We will also update our activity reports every time we commit something. 
+
+## MVP Section
+
 * We have decided that our project is an MVP as we are not creating multiple finished projects and starting over and over again but instead working on one project continuously and updating it as necessary and going along with the project.
 
 # 
