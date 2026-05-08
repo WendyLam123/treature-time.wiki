@@ -79,7 +79,7 @@ Goal: We will update our activity reports every time we commit something.
 
   Update signed by, Wendy, Maksym, Greyson, and Imogen
 
-Sprint #5 goal: We will communicate with each other about the project and our progress once a week. 
+Sprint #5 goal: We will communicate with each other about the project and our progress once a week outside of class. 
 
 ## MVP Section
 
