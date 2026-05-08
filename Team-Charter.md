@@ -74,13 +74,13 @@ Goal: We will update our activity reports every time we commit something.
 
 # **Sprint** #4 **Retrospective:**
 
-* Our experience this sprint went well. We finished the user stories and had a clear understanding of what others were walking on and what else we needed to work on. We also communicated efficiently using group chat and lab meetings. 
-* After discussing as a team we decided that the team charter does not need to be updated after this sprint and it is still satisfactory. 
+* Our experience this sprint went well. We finished the user stories and had a clear understanding of what others were walking on and what else we needed to work on. We also communicated efficiently using group chat and lab meetings.
+* After discussing as a team we decided that the team charter does not need to be updated after this sprint and it is still satisfactory.
 
   Update signed by, Wendy, Maksym, Greyson, and Imogen
-* Our goal last sprint went pretty well, and we think this goal helped a lot in allowing us to have a better understanding of our progress. So we decided our goal this sprint will still be this goal. 
+* Our goal last sprint went pretty well, and we think this goal helped a lot in allowing us to have a better understanding of our progress. So we decided our goal this sprint will still be this goal.
 
-Goal: We will also update our activity reports every time we commit something. 
+Sprint #5 goal: We will also update our activity reports every time we commit something.
 
 ## MVP Section
 
