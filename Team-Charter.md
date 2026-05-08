@@ -78,9 +78,8 @@ Goal: We will update our activity reports every time we commit something.
 * After discussing as a team we decided that the team charter does not need to be updated after this sprint and it is still satisfactory.
 
   Update signed by, Wendy, Maksym, Greyson, and Imogen
-* Our goal last sprint went pretty well, and we think this goal helped a lot in allowing us to have a better understanding of our progress. So we decided our goal this sprint will still be this goal.
 
-Sprint #5 goal: We will also update our activity reports every time we commit something.
+Sprint #5 goal: We will communicate with each other about the project and our progress once a week. 
 
 ## MVP Section
 
