@@ -1,3 +1,21 @@
+#### May 4th- May 10th, 2026
+
+##### Issues
+
+Still had to go to a lot of doctors appointments but did not have to miss class
+
+##### Activity Report
+
+45m
+
+**Update Front-end Info**
+
+Updated information on Millennium Hall. Continuing front end CSS work and editing. Proofed all new housing pages.
+
+5/10 @9:04
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
+
 #### April 27th- May 3rd, 2026
 
 ##### Issues
