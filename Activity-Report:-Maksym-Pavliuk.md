@@ -1,4 +1,20 @@
-#### April 27 - May 3, 2026
+#### May 4 - May 10, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Create - Individual Housing Pages
+
+60 min
+
+I looked back onto some of my old code, and I decided to get rid off the individual css. I found it a bit redundant that I kept using the same template and having to type it out constantly. So I decided to switch over to the web.css and made it less information heavy per page. These new pages should be fully functional, and I will continue onto Second Year dorms, as I'm almost done the rest of the pages but I just haven't published them yet. 
+
+5/10 @11:26PM kept in Progress
+
+**April 27 - May 3, 2026**
 
 **Issues**
 
