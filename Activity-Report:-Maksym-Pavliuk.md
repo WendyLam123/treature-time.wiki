@@ -10,7 +10,7 @@ Create - Individual Housing Pages
 
 60 min
 
-I looked back onto some of my old code, and I decided to get rid off the individual css. I found it a bit redundant that I kept using the same template and having to type it out constantly. So I decided to switch over to the web.css and made it less information heavy per page. These new pages should be fully functional, and I will continue onto Second Year dorms, as I'm almost done the rest of the pages but I just haven't published them yet. 
+I looked back onto some of my old code for individual pages, and I decided to get rid off the individual styles I did for each page. I found it a bit redundant that I kept using the same template and having to type it out constantly. So I decided to switch over to the web.css so that changes done to web.css can also be applied to my individual pages and I made the pages less information heavy. These new pages should be fully functional, and I will continue onto Second Year dorms, as I'm almost done the rest of the pages for the first years but I just haven't published them yet as I'm still working on cutting down information, plus this lab was way shorter because of the Sprint Review, so I wasn't able to do all I wanted.
 
 5/10 @11:26PM kept in Progress
 
