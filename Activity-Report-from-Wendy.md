@@ -9,7 +9,7 @@ none
 
 **Activity Report**
 
-Collect users' opinions - Users' Opinions page
+Collect users' opinions - Store Users' Opinion
 
 120 min
 
