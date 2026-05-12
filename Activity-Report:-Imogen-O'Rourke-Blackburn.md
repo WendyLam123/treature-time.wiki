@@ -6,7 +6,7 @@ Still had to go to a lot of doctors appointments but did not have to miss class
 
 ##### Activity Report
 
-45m
+35m
 
 **Update Front-end Info**
 
