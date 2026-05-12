@@ -102,4 +102,14 @@ This week I wasn't really that busy so I had a lot of time to work on our projec
 
 This week I worked on creating the results.html page. Before, when the user calculated their results, they were displayed right on the calculator page. For cleanliness, we wanted to change it so that the user was redirected to their own results page. So I wrote the results.html ad changed the logic so that the user gets rerouted.
 
-This week I wasn't really that busy so I had a lot of time to work on our project and finish my task.
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**May 4th - May 11th 2026**
+
+This week I had to go home for Mother's day so I wasn't able to do a lot of work but I was able to finish my ticket
+
+**Activity Report**
+
+This week I worked on updating the navbar for the calculator page to match the other pages. It was really bad before, just links to click on. Now it matches the other and it looks a lot neater. To do this I just had to update the calculator.html page. 
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
