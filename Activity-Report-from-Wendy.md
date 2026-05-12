@@ -13,9 +13,11 @@ Collect users' opinions - Users' Opinions page
 
 120 min
 
-I created a PHP file and moved the HTML form to the PHP file. I made the submitted form to store in a txt file using the append method in an organized format. When the user submits the form, the code will check if the form is submitted using the post method, and then grab all the data using the 'name' and write the data in the feedback_form.txt file. 
+I created a PHP file and moved the HTML form to the PHP file. I made the submitted form to store in a txt file using the append method in an organized format. When the user submits the form, the code will check if the form is submitted using the post method, and then grab all the data using the 'name' and write the data in the feedback_form.txt file.
 
 5/8 @13:25 moved to Review
+
+I can confirm that I have read the activity reports of Maksym and Imogen, but I am still waiting for Grayson's.
 
 #### April 27 - May 3, 2026
 
