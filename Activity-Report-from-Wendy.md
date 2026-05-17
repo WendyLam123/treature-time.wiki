@@ -1,6 +1,20 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### May 11 - May 17, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Dining – Individual Dining Location Pages
+
+60 min
+
+I created new pages for the dining locations and added more information and more photos. I linked the new pages with the dining locations blocks on the dining page. 
+
 #### May 4 - May 10, 2026
 
 **Issues**
