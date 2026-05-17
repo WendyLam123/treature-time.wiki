@@ -11,9 +11,11 @@ none
 
 Dining – Individual Dining Location Pages
 
-60 min
+120 min
 
-I created new pages for the dining locations and added more information and more photos. I linked the new pages with the dining locations blocks on the dining page. 
+I created a new page for the urban eatery and added more information, such as customer reviews, the urban eatery's phone number, address, and price. I linked the urban eatery menu website on the page using an iframe and Chrome highlight to make it open at the menu position. 
+
+I linked the new page with the urban eatery blocks on the dining page to make user can click the block and open the individual dining location page on a new tab. I adjusted the dining page diningLocation block to add hover effect and make it more dynamic. 
 
 #### May 4 - May 10, 2026
 
