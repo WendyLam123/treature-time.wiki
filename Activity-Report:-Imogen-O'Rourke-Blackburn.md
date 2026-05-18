@@ -1,3 +1,21 @@
+#### May 11th- May 17th, 2026
+
+##### Issues
+
+No issues
+
+##### Activity Report
+
+52m
+
+**Update Front-end Info**
+
+Made edits to housing page and looked over dining page. Need to connect with Wendy on dining page css and info. Continuing front end CSS work and editing. Continued all new housing pages.
+
+5/17 @10:48 **In-Progress**
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
+
 #### May 4th- May 10th, 2026
 
 ##### Issues
