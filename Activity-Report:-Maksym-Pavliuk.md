@@ -1,3 +1,19 @@
+#### May 11 - May 17, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Create - Individual Housing Pages
+
+120 min
+
+I worked on adding the rest of the pages, and I was able to add the Van Rensselaer Hall Page, Towers Hall Page, North Hall Page, Caneris Hall Page, and Race Street Residences Page. I noticed the that all the individual pages, had a visibility issue for the actual names below the Logo, so I changed the letters to white instead of the plain black letters.
+
+5/18 4:09PM - Moved to Review
+
 #### May 4 - May 10, 2026
 
 **Issues**
