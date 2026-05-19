@@ -110,6 +110,20 @@ This week I had to go home for Mother's day so I wasn't able to do a lot of work
 
 **Activity Report**
 
-This week I worked on updating the navbar for the calculator page to match the other pages. It was really bad before, just links to click on. Now it matches the other and it looks a lot neater. To do this I just had to update the calculator.html page. 
+This week I worked on updating the navbar for the calculator page to match the other pages. It was really bad before, just links to click on. Now it matches the other and it looks a lot neater. To do this I just had to update the calculator.html page.
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**May 12th - May 18th 2026**
+
+This week I didn't really have many blockers, just some studying for tests and work to do. I spent time fixing the code I wrote for last week's ticket
+
+**Activity Report**
+
+Last week, I worked on fixing the navbar for the calculator.html page. I had thought that I fixed it but when I refreshed the server the changes didn't look as good as I thought they would. This week, I spent time fixing the navbar to actually look good and fit the theme of the website. To do this, I just updated the style of the links and the navbar in calculator.html
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+```html
+style = "color: #E9D358; padding:10px", 
+```
