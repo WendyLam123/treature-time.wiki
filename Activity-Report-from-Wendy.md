@@ -13,9 +13,11 @@ Dining – Individual Dining Location Pages
 
 120 min
 
-I created a new page for the urban eatery and added more information, such as customer reviews, the urban eatery's phone number, address, and price. I linked the urban eatery menu website on the page using an iframe and Chrome highlight to make it open at the menu position. 
+I created a new page for the urban eatery and added more information, such as customer reviews, the urban eatery's phone number, address, and price. I linked the urban eatery menu website on the page using an iframe and Chrome highlight to make it open at the menu position.
 
-I linked the new page with the urban eatery blocks on the dining page to make user can click the block and open the individual dining location page on a new tab. I adjusted the dining page diningLocation block to add hover effect and make it more dynamic. 
+I linked the new page with the urban eatery blocks on the dining page to make user can click the block and open the individual dining location page on a new tab. I adjusted the dining page diningLocation block to add hover effect and make it more dynamic.
+
+I can confirm that I have read the activity reports of Maksym and Imogen, but I am still waiting for Grayson's.
 
 #### May 4 - May 10, 2026
 
@@ -33,7 +35,7 @@ I created a PHP file and moved the HTML form to the PHP file. I made the submitt
 
 5/8 @13:25 moved to Review
 
-I can confirm that I have read the activity reports of Maksym and Imogen, but I am still waiting for Grayson's.
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson's.
 
 #### April 27 - May 3, 2026
 
