@@ -1,6 +1,20 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### May 18 - May 24, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Dining – Individual Dining Location Pages
+
+120 min
+
+I linked the Perelman and urban pages with the dining locations cards and made it possible to open to the next tab. I added content to the Perelman, such as an embedded map. 
+
 #### May 11 - May 17, 2026
 
 **Issues**
