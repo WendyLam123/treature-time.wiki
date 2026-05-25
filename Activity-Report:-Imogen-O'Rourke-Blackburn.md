@@ -6,6 +6,26 @@ No issues
 
 ##### Activity Report
 
+47m
+
+**Update Front-end Info**
+
+Made edits to the race hall page. Was able to connect with Wendy over the dining pages dureing lab Continuing front end CSS work and editing. 
+
+5/22 @5:46 **In-Progress**
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
+
+#### 
+
+#### May 11th- May 17th, 2026
+
+##### Issues
+
+No issues
+
+##### Activity Report
+
 52m
 
 **Update Front-end Info**
