@@ -1,4 +1,4 @@
-#### May 11th- May 17th, 2026
+#### May 18th- May 24th, 2026
 
 ##### Issues
 
@@ -10,7 +10,7 @@ No issues
 
 **Update Front-end Info**
 
-Made edits to the race hall page. Was able to connect with Wendy over the dining pages dureing lab Continuing front end CSS work and editing. 
+Made edits to the race hall page. Was able to connect with Wendy over the dining pages dureing lab Continuing front end CSS work and editing.
 
 5/22 @5:46 **In-Progress**
 
