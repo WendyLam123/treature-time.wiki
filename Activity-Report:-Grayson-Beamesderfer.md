@@ -123,3 +123,13 @@ This week I didn't really have many blockers, just some studying for tests and w
 Last week, I worked on fixing the navbar for the calculator.html page. I had thought that I fixed it but when I refreshed the server the changes didn't look as good as I thought they would. This week, I spent time fixing the navbar to actually look good and fit the theme of the website. To do this, I just updated the style of the links and the navbar in calculator.html
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**May 19th - May 25th 2026**
+
+This week I had a few blockers, I went home for memorial day weekend and spent some time with family. I spent time fixing one of the pages because one of the images wasn't showing up
+
+**Activity Report**
+
+Our website is basically finished. There were only a few things here and there that don't work but most of the stuff that we need to do is finished so I didn't have a lot of work to do. One of the images on the dining page doesn't show up because it's not linked correctly. I went into dining.html and fixed this, now the image shows up
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
