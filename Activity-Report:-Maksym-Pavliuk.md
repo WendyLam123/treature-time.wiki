@@ -14,7 +14,7 @@ Housing - Add Second Year Options
 
 I created a new section of the page for Second Year options in the Housing html with me now listing Summit and Chestnut Square, and I also moved down the Caneris Hall and seperated the First year housing and Second Year housing. I also created the individual pages for Summit and Chestnut Square, with all the information and floor plans laid out.
 
-I can confirm that I have read the activity reports of Imogens and Wendys reports, but Im still waiting on Graysons.
+I can confirm that I have read the activity reports of Imogens, Wendys and Graysons.
 
 #### May 11 - May 17, 2026
 
