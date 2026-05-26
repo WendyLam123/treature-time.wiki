@@ -17,7 +17,7 @@ Dining – Individual Dining Location Pages
 
 I linked the Perelman and urban pages with the dining locations cards and made it possible to open to the next tab. I added content to the Perelman, such as an embedded map.
 
-I can confirm that I have read the activity reports of Imogen, but I am still waiting for Maksym's and Grayson's reports.
+I can confirm that I have read the activity reports of Imogen and Maksym, but I am still waiting for Grayson's reports.
 
 #### May 11 - May 17, 2026
 
