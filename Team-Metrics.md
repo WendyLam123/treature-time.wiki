@@ -1,6 +1,6 @@
 Goal this sprint: We will communicate with each other about the project and our progress once a week outside of class.
 
-![Team E4 Burndown Sprint #5.png](uploads/b8d5b4ffd541d1a32072eac8140508ee/Team_E4_Burndown_Sprint__5.png){width=600 height=371}
+![Team E4 Burndown Sprint #5 \(1\).png](uploads/05afadb68247ca87c72a386a96e5cd3a/Team_E4_Burndown_Sprint__5__1_.png){width=600 height=371}
 
 Goal: We will update our activity reports every time we commit something.
 
