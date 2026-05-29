@@ -1,6 +1,22 @@
 ---
 title: 'Activity Report: Wendy'
 ---
+#### May 25 - May 31, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Dining – Individual Dining Location Pages
+
+120 min
+
+5/29 @14:25 moved to Review
+
+I added an individual dining page for the northside dining location. I organized and expanded the northside dining location information on the northside page. I embedded a map of that location on the page. 
+
 #### May 18 - May 24, 2026
 
 **Issues**
