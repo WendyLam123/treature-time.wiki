@@ -14,6 +14,8 @@ Bug Review - Housing and Index pages
 
 I went over the housing pages and index page, to make sure everything was in order since we had completed everything we set out to do. There was only one issue with the logo for the Index.html page, so I edited it to fix it but every other page was in order.
 
+I can confirm that I read Wendy's, Imogens, and Graysons Activity reports.
+
 #### May 18 - May 24, 2026
 
 **Issues**
