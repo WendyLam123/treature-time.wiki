@@ -1,3 +1,19 @@
+#### May 25 - May 31, 2026
+
+**Issues**
+
+none
+
+**Activity Report**
+
+Bug Review - Housing and Index pages
+
+120 min
+
+5/31 @10:25 Done
+
+I went over the housing pages and index page, to make sure everything was in order since we had completed everything we set out to do. There was only one issue with the logo for the Index.html page, so I edited it to fix it but every other page was in order.
+
 #### May 18 - May 24, 2026
 
 **Issues**
