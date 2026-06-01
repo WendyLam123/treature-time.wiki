@@ -1,3 +1,21 @@
+#### May 25th- May 31st, 2026
+
+##### Issues
+
+No issues
+
+##### Activity Report
+
+50m
+
+**Update Front-end Info**
+
+Made edits to the several of the housing pages and and the index html. All information on all pages is updated and correct. Project is finished so noo more work or colaboration is to be done
+
+5/28 @14:37 **Done**
+
+I can confirm that I have read the reports of Wendy, Maksym, and Greyson
+
 #### May 18th- May 24th, 2026
 
 ##### Issues
