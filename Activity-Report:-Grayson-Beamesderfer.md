@@ -133,3 +133,13 @@ This week I had a few blockers, I went home for memorial day weekend and spent s
 Our website is basically finished. There were only a few things here and there that don't work but most of the stuff that we need to do is finished so I didn't have a lot of work to do. One of the images on the dining page doesn't show up because it's not linked correctly. I went into dining.html and fixed this, now the image shows up
 
 I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
+
+**May 26th - June 1st 2026**
+
+This week I had my midterm and I'm studying for my finals next week so those are my blockers. While recording our final pitch I noticed a problem and I made that into my ticket for this week
+
+**Activity Report**
+
+While recording our final pitch I noticed that the navbar for the calculator results page was just bare links and not matching the theme. I worked on editing results.html and making the navbar match the  rest of the page
+
+I can confirm that I have carefully read the activity reports of Imogen, Wendy, and Maksym
