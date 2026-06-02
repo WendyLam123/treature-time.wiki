@@ -8,11 +8,19 @@ none
 
 Bug Review - Housing and Index pages
 
-120 min
+90 min
 
-5/31 @10:25 Done
+5/31 @10:25PM Done
 
 I went over the housing pages and index page, to make sure everything was in order since we had completed everything we set out to do. There was only one issue with the logo for the Index.html page, so I edited it to fix it but every other page was in order.
+
+Dining – Individual Dining Location Pages
+
+30 Mins
+
+06/01 @10:30PM Move to Done
+
+Reviewed Wendy's Dining Location Pages, and they work great.
 
 I can confirm that I read Wendy's, Imogens, and Graysons Activity reports.
 
