@@ -15,7 +15,9 @@ Dining – Individual Dining Location Pages
 
 5/29 @14:25 moved to Review
 
-I added an individual dining page for the northside dining location. I organized and expanded the northside dining location information on the northside page. I embedded a map of that location on the page. 
+I added an individual dining page for the northside dining location. I organized and expanded the northside dining location information on the northside page. I embedded a map of that location on the page.
+
+I can confirm that I have read the activity reports of Maksym, Imogen, and Grayson.
 
 #### May 18 - May 24, 2026
 
