@@ -18,7 +18,7 @@ Dining – Individual Dining Location Pages
 
 30 Mins
 
-06/01 @10:30PM Move to Done
+06/01 @10:30PM Moved to Done
 
 Reviewed Wendy's Dining Location Pages, and they work great.
 
